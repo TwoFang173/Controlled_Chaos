@@ -1,0 +1,12 @@
+/None
+set GD_Shields.Skills.WillWisp_Skill_0:BehaviorProviderDefinition_0.Behavior_SpawnLootAroundPoint_1 ItemPools (ItemPoolDefinition'GD_Shields.ItemPools.UniqueBoosterShieldItemPool_WillWisp')
+/Sandworm_P
+set GD_Anemone_SandWormQueen.Character.AIDef_Rachella NodeList[6].Action None
+set GD_Anemone_SandWormQueen.Character.AIDef_Rachella NodeList[9].Action None
+/Grass_Cliffs_P
+set GD_LoaderJET.Character.CharClass_Starshriek AttributeStartingValues[0].BaseValue.BaseValueConstant 50.000000
+set GD_LoaderJET.Character.CharClass_Starshriek AttributeStartingValues[2].BaseValue.BaseValueScaleConstant 2.000000
+set GD_LoaderJET.Character.AIDef_Starshriek NodeList[13].CanRunIf None
+set GD_LoaderJET.Character.AIDef_Starshriek NodeList[13].Action None
+#set GD_LoaderJET.Character.AIDef_Starshriek NodeList[4].TimedStart.MinVal 1.000000
+#set GD_LoaderJET.Character.AIDef_Starshriek NodeList[4].TimedStart.MaxVal 10.000000

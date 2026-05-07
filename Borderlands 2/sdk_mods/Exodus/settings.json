@@ -1,0 +1,15 @@
+{
+    "Options": {
+        "Visuals": {
+            "Presets": "Default",
+            "Disable Black Outlines": false,
+            "Outlines Thickness": 200,
+            "Horizontal Axis Coefficient": 200,
+            "Vertical Axis Coefficient": 120,
+            "Horizontal Diagonal Coefficient": 500,
+            "Vertical Diagonal Coefficient": 120,
+            "Reset Visuals": false
+        }
+    },
+    "AutoEnable": true
+}

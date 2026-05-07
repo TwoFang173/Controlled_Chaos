@@ -1,0 +1,293 @@
+#GD_Aster_Pop_Spiders.Unique.PawnBalance_Ocean
+ItemPool GD_Aster_ItemPools.Runnables.Pool_Ocean
+BaseValueConstant 0.330000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Anemone_Pop_WildLife.Balance.PawnBalance_SandWorm_Rachella
+ItemPool GD_Anemone_ItemPools.Runnables.Pool_Superior
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_Sleeper
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 0.500000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_Maliwannabe
+BaseValueConstant 1.000000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Allium_BadassYeti.Balance.PawnBalance_Allium_YetiKrampus
+ItemPool GD_Allium_Itempools.Runnables.Pool_Krampus
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Allium_MarauderSnow.Balance.PawnBalance_MarauderSnowNotSarcastic
+ItemPool GD_Allium_Itempools.Runnables.Pool_NotSarcastic
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_ItempoolsEnemyUse.WeaponPools.Pool_Weapons_AssaultRifles_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Assassin1_Digi.Population.PawnBalance_BoltDude
+ItemPool GD_Lobelia_Itempools.Runnables.Pool_BoltDude
+BaseValueConstant 1.000000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Assassin4_Digi.Population.PawnBalance_EvilShadow
+ItemPool GD_Lobelia_Itempools.Runnables.Pool_Evil
+BaseValueConstant 1.000000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Assassin2_Digi.Population.PawnBalance_SillyKix
+ItemPool GD_Lobelia_Itempools.Runnables.Pool_Kix
+BaseValueConstant 1.000000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Population_Engineer.Balance.PawnBalance_Deadshot
+ItemPool GD_Itempools.Runnables.Pool_Deathshot
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.WeaponPools.Pool_Weapons_SniperRifles_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Population_Midget.Balance.PawnBalance_Duck
+ItemPool GD_Itempools.Runnables.Pool_Duck
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_ItempoolsEnemyUse.WeaponPools.Pool_Weapons_Shotguns_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Population_Loader.Balance.PawnBalance_HAYDN
+ItemPool GD_Itempools.Runnables.Pool_HAYDN
+BaseValueConstant 0.330000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.WeaponPools.Pool_Weapons_All_ButLaunchers
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Population_Probe.Balance.PawnBalance_Izago
+ItemPool GD_Itempools.Runnables.Pool_Izago
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Population_Psycho.Balance.PawnBalance_JoeyKablooey
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Nova_EnemyUse
+BaseValueConstant 1.000000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Joey
+BaseValueConstant 0.500000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_TNTina
+BaseValueConstant 0.500000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Population_Psycho.Balance.PawnBalance_OneEyedJack
+ItemPool GD_Itempools.Runnables.Pool_OneEyed
+BaseValueConstant 0.500000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_Vulture
+BaseValueConstant 0.500000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Population_Loader.Balance.PawnBalance_LoaderBadassPNSHR
+ItemPool GD_Itempools.Runnables.Pool_PNSHR
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_Extended
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_ItempoolsEnemyUse.WeaponPools.Pool_Weapons_AssaultRifles_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Population_Rakk.Balance.PawnBalance_RakkSparrow
+ItemPool GD_Itempools.Runnables.Pool_RakkSparrow
+BaseValueConstant 0.250000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_Clipper
+BaseValueConstant 0.250000
+BaseValueAttribute None
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Population_Loader.Balance.PawnBalance_LoaderSixBall
+ItemPool GD_Itempools.Runnables.Pool_SixBall
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Population_SpiderAnt.Balance.PawnBalance_SpiderlingOfCau
+ItemPool GD_Itempools.Runnables.Pool_SpiderlingCau
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Chaos_Dove
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
++
+#GD_Population_Loader.Balance.PawnBalance_Starshriek
+ItemPool GD_Itempools.Runnables.Pool_Starshriek
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_ItempoolsEnemyUse.WeaponPools.Pool_Weapons_AssaultRifles_EnemyUse
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++
+#GD_Population_PrimalBeast.Balance.Unique.PawnBalance_PrimalBeast_KnuckleDragger
+ItemPool GD_Itempools.Runnables.Pool_Knuckledragger
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.Runnables.Pool_Knuckledragger_Unique
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
+InitializationDefinition None
+BaseValueScaleConstant 1.000000
+ItemPool GD_Itempools.EarlyGame.Pool_Knuckledragger_Pistol
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Money_1or2
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Money_1or2
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Money_1or2
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Money_1or2
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Money_1or2
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Health_All
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Ammo_Repeater
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
+ItemPool GD_Itempools.AmmoAndResourcePools.Pool_Ammo_All_Emergency
+BaseValueConstant  1.000000
+BaseValueAttribute  None
+InitializationDefinition  None
+BaseValueScaleConstant  1.000000
++

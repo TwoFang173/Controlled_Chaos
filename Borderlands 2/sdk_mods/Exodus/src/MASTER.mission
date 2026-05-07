@@ -1,0 +1,360 @@
+/Orchid_Refinery_P
+#GD_Orchid_Plot_Mission07.M_Orchid_PlotMission07
+set Orchid_Refinery_Dynamic.TheWorld:PersistentLevel.Main_Sequence.SeqAct_Switch_0 OutputLinks[0].Links[0].LinkedOp SeqAct_StreamInTextures'Orchid_Refinery_Dynamic.TheWorld:PersistentLevel.Main_Sequence.SeqAct_StreamInTextures_0'
+set Orchid_Refinery_Dynamic.TheWorld:PersistentLevel.Main_Sequence.SeqAct_Switch_0 OutputLinks[0].Links[1].LinkedOp WillowSeqAct_MissionCustomEvent'Orchid_Refinery_Dynamic.TheWorld:PersistentLevel.Main_Sequence.WillowSeqAct_MissionCustomEvent_0'
+/Orchid_OasisTown_P
+#GD_Orchid_SM_Deserters.M_Orchid_Deserters
+set Orchid_OasisTown_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_2 IsEnabled True
+/Orchid_ShipGraveyard_P
+#GD_Orchid_SM_Deserters.M_Orchid_Deserters
+set Orchid_ShipGraveyard_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_4 IsEnabled True
+/None
+#GD_Orchid_Plot_Mission07.M_Orchid_PlotMission07
++GD_Orchid_ItemPools.Runnables_Dynamic.Pool_Benny
+GD_Orchid_BossWeapons.SMG.SMG_Dahl_3_SandHawk 1.000000
+/None
+#GD_Orchid_SM_Deserters.M_Orchid_Deserters
++GD_Orchid_ItemPools.Runnables_Dynamic.Pool_Deckhand
+GD_Orchid_BossWeapons.Shotgun.SG_Bandit_3_JollyRoger 1.000000
+/None
+#GD_Orchid_SM_FloppyCopy.M_Orchid_DontCopyThatFloppy
++GD_Orchid_ItemPools.Runnables_Dynamic.Pool_Toothless
+GD_Orchid_BossWeapons.SniperRifles.Sniper_Maliwan_3_Pimpernel 1.000000
+/Iris_DL3_P
+#GD_IrisDL3_PSYouSuck.M_IrisDL3_PSYouSuck
+set Iris_DL3_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_7 IsEnabled True
+/Iris_Hub2_P
+#GD_IrisHUB_MatterOfTaste.M_IrisHUB_MatterOfTaste
+set Iris_Hub2_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_11 IsEnabled True
+/Iris_DL2_P
+#GD_IrisDL2_DontTalkAbtMama.M_IrisDL2_DontTalkAbtMama
+set Iris_DL2_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_22 IsEnabled True
+/None
+#GD_Allium_Side_GrandmaRaid.M_ListenToGrandmaRaid
++GD_Iris_ItemPools.Runnables_Dynamic.Pool_TorgueGranma
+GD_Allium_Weapons.Launcher.RL_Torgue_3_Apocalypse 1.000000
+/None
+#GD_IrisHUB_WalkTheDog.M_IrisHUB_WalkTheDog
++GD_Iris_ItemPools.TorgueTokenVendor.Shoppool_WeaponMachine_Rifles
+GD_Iris_Weapons.AssaultRifles.AR_Torgue_3_BoomPuppy 0.500000
+/Sage_RockForest_P
+#GD_Sage_Ep3.M_Sage_Mission03
+set Sage_RockForest_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_1 IsEnabled True
+set Sage_RockForest_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_1 ParentEncounter None
+/None
+#GD_Aster_SwordInStone.M_SwordInStoner
++GD_Aster_ItemPools.Runnables_Dynamic.Pool_Unmotivated
+GD_Aster_Weapons.Shotguns.SG_Torgue_3_SwordSplosion 1.000000
+/Dark_Forest_P
+#GD_Aster_CriticalFail.M_CriticalFail
+set Dark_Forest_Missions.TheWorld:PersistentLevel.PopulationOpportunityDen_17 IsEnabled True
+set Dark_Forest_Missions.TheWorld:PersistentLevel.PopulationOpportunityDen_17 bUseRandomSpawns False
+set Dark_Forest_Missions.TheWorld:PersistentLevel.PopulationOpportunityDen_17 bNoRespawning True
+/OldDust_P
+#GD_Anemone_Side_Claptocurrency.M_Claptocurrency
+set OldDust_Mission_Side.TheWorld:PersistentLevel.PopulationOpportunityDen_3 IsEnabled True
+/None
+#GD_Anemone_Side_Claptocurrency.M_Claptocurrency
++GD_Anemone_ItemPools.Runnables_Dynamic.Pool_DarkWeb
+GD_Anemone_ItemGrades.Shields.ItemGrade_Gear_Shield_Standard_3_Admin 1.000000
+/None
+#GD_Anemone_Side_Echoes.M_Anemone_EchoesOfThePast
++GD_Anemone_ItemPools.Runnables_Dynamic.Pool_LtAngvar
+GD_Anemone_Weapons.A_Weapons_Legendary.Pistol_Dahl_5_Hector_Hornet 1.000000
+/None
+#GD_Anemone_Side_EyeSnipers.M_Anemone_EyeOfTheSnipers
++GD_Anemone_ItemPools.Runnables_Dynamic.Pool_LtHoffman
+GD_Anemone_Weapons.A_Weapons_Unique.Sniper_Jakobs_3_Morde_Lt 1.000000
+/None
+#GD_Anemone_Side_VaughnPart3.M_Anemone_VaughnPart3
++GD_Anemone_ItemPools.Runnables_Dynamic.Pool_URanus
+GD_Anemone_Weapons.Shotgun.Overcompensator.SG_Hyperion_6_Overcompensator 1.000000
+/Xmas_P
+#GD_Allium_KillSnowman.M_KillSnowman
+set GD_Population_AlliumXmas.Population.PopDef_Allium_Yeti_Badass:PopulationFactoryBalancedAIPawn_0 PawnBalanceDefinition AIPawnBalanceDefinition'GD_Allium_BadassYeti.Balance.PawnBalance_Allium_YetiKrampus'
+set GD_Population_AlliumXmas.Population.PopDef_Allium_Yeti_Badass ActorArchetypeList ((SpawnFactory=PopulationFactoryBalancedAIPawn'GD_Population_AlliumXmas.Population.PopDef_Allium_Yeti_Badass:PopulationFactoryBalancedAIPawn_0',Probability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),MaxActiveAtOneTime=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),TestVisibility=False,TestFOV=False))
+/Xmas_P
+#GD_Allium_KillSnowman.M_KillSnowman
+set Xmas_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_14 PopulationDef WillowPopulationDefinition'GD_Population_AlliumXmas.Population.PopDef_SnowMarauders'
+set Xmas_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_6 PopulationDef WillowPopulationDefinition'GD_Population_AlliumXmas.Population.PopDef_SnowPsychos'
+set Xmas_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_15 PopulationDef WillowPopulationDefinition'GD_Population_AlliumXmas.Population.PopDef_SnowMarauders'
+set GD_Population_AlliumXmas.Population.PopDef_SnowMarauders:PopulationFactoryBalancedAIPawn_0 PawnBalanceDefinition AIPawnBalanceDefinition'GD_Allium_MarauderSnow.Balance.PawnBalance_MarauderSnowNotSarcastic'
+set GD_Population_AlliumXmas.Population.PopDef_SnowMarauders ActorArchetypeList ((SpawnFactory=PopulationFactoryBalancedAIPawn'GD_Population_AlliumXmas.Population.PopDef_SnowMarauders:PopulationFactoryBalancedAIPawn_0',Probability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),MaxActiveAtOneTime=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),TestVisibility=False,TestFOV=False))
+/None
+#GD_Allium_Delivery.M_Delivery
++GD_Allium_Itempools.Runnables_Dynamic.Pool_Arctic
+GD_Allium_Weapons.SMG.SMG_Dahl_3_ArcticFox 1.000000
+/Pumpkin_Patch_P
+#GD_FlaxMissions.M_BloodHarvest
+set Pumpkin_Patch_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_0 IsEnabled True
+set Pumpkin_Patch_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_0 bNoRespawning False
+/None
+#GD_FlaxMissions.M_TrickOrTreat
++GD_Flax_ItemPools.Runnables_Dynamic.Pool_Jacques
+GD_Flax_Shields.A_Item.ItemGrade_Gear_Shield_Booster_CandyBag 1.000000
+/Distillery_P
+#GD_Nast_Vday_Mission_Plot.M_Nast_Vday
+set Distillery_Mission3.TheWorld:PersistentLevel.PopulationOpportunityDen_0 IsEnabled True
+set Distillery_Mission3.TheWorld:PersistentLevel.PopulationOpportunityDen_0 bNoRespawning False
+set Distillery_Mission3.TheWorld:PersistentLevel.PopulationOpportunityDen_0 bUseRandomSpawns False
+/None
+#GD_Nast_Easter_Mission_Side01.M_Nast_Easter_Side01
++GD_Nast_Itempools.Runnables_Dynamic.Pool_Sparky
+GD_Nasturtium_Weapons.SMG.SMG_Tediore_3_Fratricide 1.000000
+/Luckys_P
+#GD_Z2_LuckysDirtyMoney.M_LuckysDirtyMoney
+set Luckys_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_0 IsEnabled True
+/Ice_P
+#GD_Z1_IceManCometh.M_IceManCometh
+set Ice_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_5 IsEnabled True
+/Interlude_P
+#gd_z3_toocloseformissiles.M_TooCloseForMissiles
+set Interlude_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_32 IsEnabled True
+/HyperionCity_P
+#GD_Episode12.M_Ep12_BecomingJack
+set HyperionCity_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_20 bNoRespawning False
+set HyperionCity_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_20 IsEnabled True
+set GD_Population_Jack.Balance.PawnBalance_JacksBodyDouble DefaultItemPoolList ((ItemPool=ItemPoolDefinition'GD_JacksBodyDouble.WeaponPools.Pool_Weapons_JackBodyDouble_EnemyUse',PoolProbability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(ItemPool=ItemPoolDefinition'GD_ItempoolsEnemyUse.Shields.Pool_Shields_Standard_EnemyUse',PoolProbability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(ItemPool=ItemPoolDefinition'GD_Itempools.Runnables.Pool_Double',PoolProbability=(BaseValueConstant=0.000000,BaseValueAttribute=AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques',InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(ItemPool=ItemPoolDefinition'GD_Itempools.Runnables.Pool_Double_Unique',PoolProbability=(BaseValueConstant=0.000000,BaseValueAttribute=AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques',InitializationDefinition=None,BaseValueScaleConstant=1.000000)))
+set GD_JacksBodyDouble.Character.CharClass_JacksBodyDouble AttributeStartingValues ((Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_HealthMultiplier',BaseValue=(BaseValueConstant=7.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_EnemyNonWeaponDamageMultiplier',BaseValue=(BaseValueConstant=1.600000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_Experience.Attributes.Attribute_ExperienceMultiplier',BaseValue=(BaseValueConstant=0.700000,BaseValueAttribute=None,InitializationDefinition=AttributeInitializationDefinition'GD_AI_Balance.XP.XPMultiplier_03_NormalHigh',BaseValueScaleConstant=2.000000)),(Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_EnemyShieldMaxValueMultiplier',BaseValue=(BaseValueConstant=8.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_EnemyShieldOnIdleRegenDelayMultiplier',BaseValue=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_EnemyShieldOnIdleRegenRateMultiplier',BaseValue=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000
+set GD_JacksBodyDouble.Character.CharClass_JacksBodyDouble SpecialCombatMusicState None
+set GD_JacksBodyDouble.Character.BodyClass_JacksBodyDouble DeathDef BodyClassDeathDefinition'GD_EngineerArmsShared.Death.BodyDeath_EngineerArmsShared'
+/FinalBossAscent_P
+#GD_Episode17.M_Ep17_KillJack
+set FinalBossAscent_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_7 PopulationDef None
+set FinalBossAscent_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_9 PopulationDef WillowPopulationDefinition'GD_Population_Engineer.Population.PopDef_BlackOps'
+set FinalBossAscent_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_1 PopulationDef WillowPopulationDefinition'GD_Population_Engineer.Population.PopDef_EngineerMix_Military_Ascent'
+set GD_Population_Engineer.Population.PopDef_BlackOps:PopulationFactoryBalancedAIPawn_0 PawnBalanceDefinition AIPawnBalanceDefinition'GD_Population_Engineer.Balance.PawnBalance_Deadshot'
+/CraterLake_P
+#GD_Z3_ChosenOne.M_ChosenOne
+set GD_Z3_ChosenOneData.Population.Pop_ChosenOne_KaiCorpse ActorArchetypeList ((SpawnFactory=PopulationFactoryBalancedAIPawn'GD_Population_Psycho.Population.PopDef_PsychoMix_Regular:PopulationFactoryBalancedAIPawn_1',Probability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),MaxActiveAtOneTime=(BaseValueConstant=0.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=0.000000),TestVisibility=False,TestFOV=False))
+set CraterLake_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_1 bAlwaysSeeInThreatRadius True
+set CraterLake_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_1 bPatrolDen True
+set CraterLake_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_1 ThreatRadius 4000.000000
+/Fyrestone_P
+#GD_Episode15.M_Ep15_CharacterAssassination
+set GD_Population_Loader.Population.PopDef_LoaderSuperBadass:PopulationFactoryBalancedAIPawn_1 PawnBalanceDefinition AIPawnBalanceDefinition'GD_Population_Loader.Balance.PawnBalance_HAYDN'
+set GD_Population_Loader.Population.PopDef_LoaderSuperBadass ActorArchetypeList ((SpawnFactory=PopulationFactoryBalancedAIPawn'GD_Population_Loader.Population.PopDef_LoaderSuperBadass:PopulationFactoryBalancedAIPawn_1',Probability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),MaxActiveAtOneTime=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000),TestVisibility=False,TestFOV=False))
+set Fyrestone_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_59 MaxTotalActors 1
+/damtop_p
+#GD_Episode06.M_Ep6_RescueRoland
+set DamTop_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_5 IsEnabled True
+set DamTop_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_5 Aspect None
+set GD_Population_Loader.Population.PopDef_LoaderBadass:PopulationFactoryBalancedAIPawn_1 PawnBalanceDefinition AIPawnBalanceDefinition'GD_Population_Loader.Balance.PawnBalance_LoaderBadassPNSHR'
+set HyperionBotAttachments.Materials.Mati_Attachment_Badass VectorParameterValues ((ParameterName="p_AColorHilight",ParameterValue=(R=1.043293,G=1.043293,B=1.043293,A=1.000000),ExpressionGUID=(A=1931989243,B=1151480832,C=-1051807318,D=954325266)),(ParameterName="p_AColorMidtone",ParameterValue=(R=0.843293,G=0.843293,B=0.843293,A=1.000000),ExpressionGUID=(A=-2133152122,B=1080953534,C=175288746,D=1698216037)),(ParameterName="p_AColorShadow",ParameterValue=(R=0.143293,G=0.143293,B=0.143293,A=1.000000),ExpressionGUID=(A=1533999144,B=1338331127,C=-2144177746,D=897556502)),(ParameterName="p_BColorHilight",ParameterValue=(R=0.043293,G=0.067416,B=0.059682,A=1.000000),ExpressionGUID=(A=-878218383,B=1311711660,C=-304998474,D=109237423)),(ParameterName="p_BColorMidtone",ParameterValue=(R=0.078652,G=0.065619,B=0.054753,A=1.000000),ExpressionGUID=(A=265200727,B=1294719014,C=1836351139,D=-1028040496)),(ParameterName="p_BColorShadow",ParameterValue=(R=0.020000,G=0.020000,B=0.020000,A=1.000000),ExpressionGUID=(A=1585021958,B=1196163512,C=1058968469,D=-467912419)),(ParameterName="p_CColorHilight",ParameterValue=(R=0.039326,G=0.014906,B=0.009344,A=1.000000),ExpressionGUID=(A=-380837515,B=1336182965,C=-1907054456,D=81137075)),(ParameterName="p_CColorMidtone",ParameterValue=(R=0.007738,G=0.028090,B=0.008241,A=1.000000),ExpressionGUID=(A=55937999,B=1202767501,C=1011952288,D=191214993)),(ParameterName="p_CColorShadow",ParameterValue=(R=0.224719,G=0.219919,B=0.075429,A=1.000000),ExpressionGUID=(A=1855334946,B=1312630348,C=-1548841594,D=1625331817)),(ParameterName="p_ColorD",ParameterValue=(R=0.132854,G=0.134831,B=0.123785,A=1.000000),ExpressionGUID=(A=683947799,B=1081376925,C=1495031728,D=-1996015981)),(ParameterName="p_EmissiveScale",ParameterValue=(R=0.000000,G=0.000000,B=0.000000,A=1.000000),ExpressionGUID=(A=-851590370,B=1334593553,C=-1970929011,D=578716552)))
+set HyperionBotAttachments.Materials.Mati_Attachment_Badass_Overheat VectorParameterValues ((ParameterName="p_AColorHilight",ParameterValue=(R=1.043293,G=1.043293,B=1.043293,A=1.000000),ExpressionGUID=(A=1931989243,B=1151480832,C=-1051807318,D=954325266)),(ParameterName="p_AColorMidtone",ParameterValue=(R=0.843293,G=0.843293,B=0.843293,A=1.000000),ExpressionGUID=(A=-2133152122,B=1080953534,C=175288746,D=1698216037)),(ParameterName="p_AColorShadow",ParameterValue=(R=0.1432933,G=0.143293,B=0.143293,A=1.000000),ExpressionGUID=(A=1533999144,B=1338331127,C=-2144177746,D=897556502)),(ParameterName="p_BColorHilight",ParameterValue=(R=0.043293,G=0.067416,B=0.059682,A=1.000000),ExpressionGUID=(A=-878218383,B=1311711660,C=-304998474,D=109237423)),(ParameterName="p_BColorMidtone",ParameterValue=(R=0.078652,G=0.065619,B=0.054753,A=1.000000),ExpressionGUID=(A=265200727,B=1294719014,C=1836351139,D=-1028040496)),(ParameterName="p_BColorShadow",ParameterValue=(R=0.000000,G=0.000000,B=0.000000,A=1.000000),ExpressionGUID=(A=1585021958,B=1196163512,C=1058968469,D=-467912419)),(ParameterName="p_CColorHilight",ParameterValue=(R=0.039326,G=0.014906,B=0.009344,A=1.000000),ExpressionGUID=(A=-380837515,B=1336182965,C=-1907054456,D=81137075)),(ParameterName="p_CColorMidtone",ParameterValue=(R=0.027738,G=0.028090,B=0.028241,A=1.000000),ExpressionGUID=(A=55937999,B=1202767501,C=1011952288,D=191214993)),(ParameterName="p_CColorShadow",ParameterValue=(R=0.224719,G=0.219919,B=0.275429,A=1.000000),ExpressionGUID=(A=1855334946,B=1312630348,C=-1548841594,D=1625331817)),(ParameterName="p_ColorD",ParameterValue=(R=0.132854,G=0.134831,B=0.123785,A=1.000000),ExpressionGUID=(A=683947799,B=1081376925,C=1495031728,D=-1996015981)),(ParameterName="p_EmissiveScale",ParameterValue=(R=0.000000,G=0.000000,B=0.000000,A=1.000000),ExpressionGUID=(A=-851590370,B=1334593553,C=-1970929011,D=578716552)))
+/HypInterlude_P
+#GD_Episode06.M_Ep6_RescueRoland
+set HypInterlude_P.TheWorld:PersistentLevel.PopulationOpportunityDen_15 IsEnabled True
+set HypInterlude_P.TheWorld:PersistentLevel.PopulationOpportunityDen_15 bNoRespawning False
+set HypInterlude_P.TheWorld:PersistentLevel.PopulationOpportunityDen_15 Aspect None
+set HypInterlude_P.TheWorld:PersistentLevel.PopulationOpportunityDen_15 GeneratedEvents ()
+set GD_ConstructorRoland.Character.BodyClass_ConstructorRoland BodyComposition (Attachments=((Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SkeletalMeshComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SkeletalMeshComponent_276',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName=,HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=1),ParentAttachmentIdentifier="Mesh",AttachmentBaseInstanceDataIndex=-1,SwitchIdentifier=0),(Data=(Name="Spawn1",Type=IDT_ActorTemplate,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=WillowPopulationPoint_Dynamic'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:WillowPopulationPoint_Dynamic_5',ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Spawn1",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=2),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Spawn2",Type=IDT_ActorTemplate,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=WillowPopulationPoint_Dynamic'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:WillowPopulationPoint_Dynamic_6',ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Spawn2",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=3),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Spawn3",Type=IDT_ActorTemplate,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=WillowPopulationPoint_Dynamic'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:WillowPopulationPoint_Dynamic_7',ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Spawn3",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=4),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Switch_EyeGlow",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=3,BitsRequiredForMaxSwitchValue=2,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="EyeGlow",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=5),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="EyeGlow",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_22',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="EyeGlow",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=6),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=4,SwitchIdentifier=1),(Data=(Name="EyeGlow",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_23',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="EyeGlow",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=7),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=4,SwitchIdentifier=2),(Data=(Name="EyeGlow",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_24',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="EyeGlow",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=8),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=4,SwitchIdentifier=3),(Data=(Name="Switch_Jets",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=True,Int=1,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="FX_JetBlast",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=9),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Switch_JetBlast2",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="FX_JetBlast",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=10),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=8,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_25',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="FX_JetBlast",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=11),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=9,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_26',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="FX_JetBlast",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=12),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=8,SwitchIdentifier=1),(Data=(Name=,Type=IDT_Object,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=SkelControlSingleBone'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SkelControlSingleBone_335',ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Launcher",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=13),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Switch_Shield",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=False,Int=1,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=14),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_27',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=15),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=13,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=StaticMeshComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:StaticMeshComponent_258',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=BodyHitRegionDefinition'GD_ConstructorShared.HitRegions.HitRegion_Constructor_Shield',InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=16),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=13,SwitchIdentifier=1),(Data=(Name="MagicShield",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_28',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=17),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=13,SwitchIdentifier=1),(Data=(Name="Switch_Construct_Beam1",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=18),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_29',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=19),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=17,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_30',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=20),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=17,SwitchIdentifier=1),(Data=(Name="Switch_Construct_Beam",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=21),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_31',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=22),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=20,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_32',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=23),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=20,SwitchIdentifier=1),(Data=(Name="Switch_Shield2",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=False,Int=1,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=24),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_33',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=25),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=23,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=StaticMeshComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:StaticMeshComponent_259',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=BodyHitRegionDefinition'GD_ConstructorShared.HitRegions.HitRegion_Constructor_Shield',InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=26),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=23,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_34',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Eye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=27),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=23,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_199',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=28),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_200',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=29),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_201',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=30),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_202',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=31),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Switch_Prison",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=True,Int=1,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=32),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="ID_Mesh1",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=33),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=31,SwitchIdentifier=1),(Data=(Name="ID_PrisonPart",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=34),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=31,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=35),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=31,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=36),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=31,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=37),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=31,SwitchIdentifier=1),(Data=(Name="RolandSpawn",Type=IDT_ActorTemplate,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=38),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="SpawnDrone",Type=IDT_ActorTemplate,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=WillowPopulationPoint_Dynamic'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:WillowPopulationPoint_Dynamic_9',ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Root",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=39),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="FlareSourceSocket",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_203',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=40),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="FlareSourceSocket",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_204',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=41),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="FlareSourceSocket",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_205',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=42),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="FlareSourceSocket",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_206',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=43),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="FlareSourceSocket",Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=SocketComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:SocketComponent_207',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=44),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Switch_Dead",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=True,Int=1,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=45),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=StaticMeshComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:StaticMeshComponent_264',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=46),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=44,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_36',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="Body",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=47),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name="Switch_Construct_Beam2",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="RightEye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=48),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_37',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="RightEye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=49),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=47,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_38',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="RightEye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=50),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=47,SwitchIdentifier=1),(Data=(Name="Switch_Construct_Beam3",Type=IDT_Switch,Replication=IDR_Server,MaxSwitchValue=1,BitsRequiredForMaxSwitchValue=1,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=None,CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="LeftEye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=51),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=0,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_39',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="LeftEye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=52),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=50,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=True,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=ParticleSystemComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:ParticleSystemComponent_40',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName="LeftEye",HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=53),ParentAttachmentIdentifier=,AttachmentBaseInstanceDataIndex=50,SwitchIdentifier=1),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=CylinderComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:CylinderComponent_524',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName=,HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=54),ParentAttachmentIdentifier="CylinderComponent",AttachmentBaseInstanceDataIndex=-1,SwitchIdentifier=0),(Data=(Name=,Type=IDT_ActorComponent,Replication=IDR_Server,MaxSwitchValue=0,BitsRequiredForMaxSwitchValue=0,Bool=False,DeleteByOwner=False,Int=0,Float=0.000000,Vector=(X=0.000000,Y=0.000000,Z=0.000000),Object=None,ComponentData=(Component=BulletListenerComponent'GD_ConstructorRoland.Character.Pawn_ConstructorRoland:BulletListenerComponent_56',CollisionType=COLLIDE_CustomDefault,bAttachToMesh=False,bIsUsable=False,bIsSecondaryUsable=False,MeshSocketName=,HitRegionDefinition=None,InteractIcon=None,SecondaryInteractIcon=None),String=,BodyCompositionIndex=55),ParentAttachmentIdentifier="SecondaryCylinders",AttachmentBaseInstanceDataIndex=-1,SwitchIdentifier=0)),MaxExpectedComponents=0,HasHomingTargetComponents=False)
+set GD_Population_Constructor.Balance.Unique.PawnBalance_ConstructorRoland DefaultItemPoolList ((ItemPool=ItemPoolDefinition'GD_Itempools.ShieldPools.Pool_Shields_Standard',PoolProbability=(BaseValueConstant=1.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(ItemPool=ItemPoolDefinition'GD_Itempools.Runnables.Pool_Warden',PoolProbability=(BaseValueConstant=0.000000,BaseValueAttribute=AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques',InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(ItemPool=ItemPoolDefinition'GD_Itempools.Runnables.Pool_Warden_Unique',PoolProbability=(BaseValueConstant=0.000000,BaseValueAttribute=AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques',InitializationDefinition=None,BaseValueScaleConstant=1.000000)))
+set GD_ConstructorRoland.Character.CharClass_ConstructorRoland AttributeStartingValues ((Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_HealthMultiplier',BaseValue=(BaseValueConstant=20.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_EnemyNonWeaponDamageMultiplier',BaseValue=(BaseValueConstant=2.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_Experience.Attributes.Attribute_ExperienceMultiplier',BaseValue=(BaseValueConstant=0.000000,BaseValueAttribute=None,InitializationDefinition=AttributeInitializationDefinition'GD_AI_Balance.XP.XPMultiplier_07_SuperBadass',BaseValueScaleConstant=1.000000)),(Attribute=ResourcePoolAttributeDefinition'D_Attributes.ShieldResourcePool.ShieldMaxValue',BaseValue=(BaseValueConstant=20.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'D_Attributes.DamageSourceModifiers.ReceivedGrenadeDamageModifier',BaseValue=(BaseValueConstant=0.100000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)),(Attribute=AttributeDefinition'GD_Balance_HealthAndDamage.AIParameters.Attribute_EnemyShieldMaxValueMultiplier',BaseValue=(BaseValueConstant=10.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000)))
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.GrenadeModPools_Dynamic.Pool_GrenadeMods_06_Legendary
+GD_Orchid_GrenadeMods.A_Item_Custom.GM_Manager 1.000000
+#GD_Anemone_Plot_Mission060.M_Anemone_PlotMission060
++GD_Itempools.GrenadeModPools_Dynamic.Pool_GrenadeMods_06_Legendary
+GD_Anemone_GrenadeMods.A_Item.GM_Crematoria 1.000000
+/None
+#GD_Z3_OutOfBody.M_OutOfBody
++GD_Itempools.Runnables_Dynamic.Pool_1340
+GD_Weap_Shotgun.A_Weapons_Unique.SG_Hyperion_3_Shotgun1340 1.000000
+GD_ItemGrades.Shields.ItemGrade_Gear_Shield_Absorption_1340 1.000000
+/None
+#gd_z2_notetoself.M_NoteToSelf
++GD_Itempools.Runnables_Dynamic.Pool_BigBoy
+GD_Weap_Launchers.A_Weapons_Unique.RL_Bandit_3_Roaster 1.000000
+/None
+#GD_Z3_LostTreasure.M_LostTreasure
++GD_Itempools.Runnables_Dynamic.Pool_Blue
+GD_Weap_Pistol.A_Weapons_Unique.Pistol_Dahl_3_Dahlminator 1.000000
+/None
+#GD_Z2_KillTheSheriff.M_KillTheSheriff
++GD_Itempools.Runnables_Dynamic.Pool_Deputy
+GD_Artifacts.A_Item_Unique.A_Deputy 1.000000
+/None
+#GD_Z2_HellHathNo.M_FloodingHyperionCity
++GD_Itempools.Runnables_Dynamic.Pool_Foreman
+GD_GrenadeMods.A_Item_Custom.GM_KissOfDeath 1.000000
+/None
+#GD_Z1_IceManCometh.M_IceManCometh
++GD_Itempools.Runnables_Dynamic.Pool_FreezingPsycho
+GD_Weap_Pistol.A_Weapons_Unique.Pistol_Tediore_3_Brickwork 1.000000
+/None
+#GD_Z2_MothersDayGift.BalanceDefs.M_MothersDayGift
++GD_Itempools.Runnables_Dynamic.Pool_Henry
+GD_ItemGrades.Shields.ItemGrade_Gear_Shield_Roid_04_LoveThumper 1.000000
+/None
+#GD_Z2_ARealBoy.M_ARealBoy_Human
++GD_Itempools.Runnables_Dynamic.Pool_KingMong
+GD_Weap_Pistol.A_Weapons_Unique.Pistol_Hyperion_3_Fibber 1.000000
+/None
+#GD_Z1_CordiallyInvited.M_CordiallyInvited03
++GD_Itempools.Runnables_Dynamic.Pool_MadameVonBartlesby
+GD_Weap_Pistol.A_Weapons_Unique.Pistol_Dahl_3_Teapot 1.000000
+/None
+#GD_Z3_Bane.M_Bane
++GD_Itempools.Runnables_Dynamic.Pool_McNally
+GD_Weap_SMG.A_Weapons_Unique.SMG_Hyperion_3_Bane 1.000000
+/None
+#GD_Z2_DuelingBanjos.M_DuelingBanjos
++GD_Itempools.Runnables_Dynamic.Pool_MickZaford
+GD_Weap_Shotgun.A_Weapons_Unique.SG_Torgue_3_Landscaper 1.000000
+/None
+#GD_Z3_ChosenOne.M_ChosenOne
++GD_Itempools.Runnables_Dynamic.Pool_Mortar
+GD_Weap_AssaultRifle.A_Weapons_Unique.AR_Torgue_3_EvilSmasher 1.000000
+/None
+#GD_Z2_SlapHappy.M_SlapHappy
++GD_Itempools.Runnables_Dynamic.Pool_OldSlappy
+GD_Weap_Shotgun.A_Weapons_Unique.SG_Tediore_3_Octo 1.000000
+/None
+#GD_Z2_FreeWilly.M_FreeWilly
++GD_Itempools.Runnables_Dynamic.Pool_Pimon
+GD_Weap_SniperRifles.A_Weapons_Unique.Sniper_Jakobs_3_Tresspasser 1.000000
+/None
+#GD_Z1_ChildrenOfPhoenix.M_TheEnkindling
++GD_Itempools.Runnables_Dynamic.Pool_PyreThresher
+GD_ItemGrades.Shields.ItemGrade_Gear_Shield_Nova_Phoenix 1.000000
+/None
+#GD_Z1_WontGetFooled.M_WontGetFooled
++GD_Itempools.Runnables_Dynamic.Pool_Sheriff
+GD_Weap_Pistol.A_Weapons_Unique.Pistol_Jakobs_3_Law 1.000000
+/None
+#gd_z3_toocloseformissiles.M_TooCloseForMissiles
++GD_Itempools.Runnables_Dynamic.Pool_Shirtless
+GD_Weap_Launchers.A_Weapons_Unique.RL_Vladof_3_Sidewinder 1.000000
+/None
+#GD_Z2_DemonHunter.M_DemonHunter
++GD_Itempools.Runnables_Dynamic.Pool_SkagzillaMom
+GD_Weap_SniperRifles.A_Weapons_Unique.Sniper_Jakobs_3_Buffalo 1.000000
+/None
+#GD_Z2_DuelingBanjos.M_DuelingBanjos
++GD_Itempools.Runnables_Dynamic.Pool_TectorHodunk
+GD_Weap_SMG.A_Weapons_Unique.SMG_Maliwan_3_Chulainn 1.000000
+/None
+#GD_Z2_SplinterGroup.M_SplinterGroup
++GD_Itempools.Runnables_Dynamic.Pool_TMNT
+GD_Weap_Shotgun.A_Weapons_Unique.SG_Bandit_3_RokSalt 1.000000
+/None
+#GD_Z2_FreeWilly.M_FreeWilly
++GD_Itempools.Runnables_Dynamic.Pool_Tumba
+GD_Weap_SniperRifles.A_Weapons_Unique.Sniper_Jakobs_3_Tresspasser 1.000000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.ShieldPools_Dynamic.Pool_Shields_Chimera_06_Legendary
+GD_Orchid_Shields.A_Item_Custom.ItemGrade_Gear_Shield_Chimera_05_Dynamo 1.000000
+/None
+#GD_Aster_Plot_Mission04.M_Aster_PlotMission04
++GD_Itempools.ShieldPools_Dynamic.Pool_Shields_Juggernaut_06_Legendary
+GD_Aster_ItemGrades.Shields.ItemGrade_Gear_Shield_Juggernaut_05_Warcry 1.000000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.ShieldPools_Dynamic.Pool_Shields_NovaShields_All_06_Legendary
+GD_Orchid_Shields.A_Item_Custom.ItemGrade_Gear_Shield_Nova_05_Hypernova 1.000000
+#GD_Anemone_Plot_Mission060.M_Anemone_PlotMission060
++GD_Itempools.ShieldPools_Dynamic.Pool_Shields_NovaShields_All_06_Legendary
+GD_Anemone_ItemGrades.Shields.ItemGrade_Gear_Shield_Nova_Explosive_Denominator 1.000000
+/None
+#GD_IrisEpisode06.M_IrisEp6_LongWayToTheTop
++GD_Itempools.ShieldPools_Dynamic.Pool_Shields_Standard_06_Legendary
+GD_Iris_Shields.A_Item.ItemGrade_Gear_Shield_Standard_05_Jolt 1.000000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_AssaultRifles_06_Legendary
+GD_Orchid_BossWeapons.AssaultRifle.AR_Torgue_5_Exterminator 1.000000
+#GD_Aster_Plot_Mission04.M_Aster_PlotMission04
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_AssaultRifles_06_Legendary
+GD_Aster_Weapons.AssaultRifles.AR_Jakobs_5_Patience 1.000000
+GD_Aster_Weapons.AssaultRifles.AR_Bandit_5_Lord 1.000000
+#GD_Nast_Vday_Mission_Plot.M_Nast_Vday
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_AssaultRifles_06_Legendary
+GD_Nasturtium_Weapons.AssaultRifle.AR_Jakobs_5_Monty 1.000000
+/None
+#GD_IrisEpisode06.M_IrisEp6_LongWayToTheTop
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Launchers_06_Legendary
+GD_Iris_Weapons.Launchers.RL_Vladof_5_Blaze 1.000000
+#GD_Sage_Ep5.M_Sage_Mission05
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Launchers_06_Legendary
+GD_Sage_Weapons.Launcher.RL_Tediore_5_Binary 1.000000
+/None
+#GD_Z2_SafeAndSound.M_SafeAndSound
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Moxxi
+GD_Weap_Shotgun.A_Weapons_Unique.SG_Hyperion_3_HeartBreaker 1.000000
+#GD_Z2_Rakkaholics.M_Rakkaholics
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Moxxi
+GD_Weap_Pistol.A_Weapons_Unique.Pistol_Maliwan_3_Rubi 1.000000
+#GD_IrisHUB_Wanted.M_IrisHUB_Wanted
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Moxxi
+GD_Iris_Weapons.AssaultRifles.AR_Vladof_3_Kitten 1.000000
+#GD_IrisHUB_WalkTheDog.M_IrisHUB_WalkTheDog
++GD_Iris_ItemPools.TorgueTokenVendor.Shoppool_WeaponMachine_Rifles
+GD_Iris_Weapons.AssaultRifles.AR_Torgue_3_BoomPuppy 1.000000
+#GD_Aster_CriticalFail.M_CriticalFail
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Moxxi
+GD_Aster_Weapons.SMGs.SMG_Maliwan_3_Crit 1.000000
+#GD_Nast_Vday_Mission_Side01.M_Nast_Vday_Side01
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Moxxi
+GD_Nasturtium_Weapons.Shotgun.SG_Jakobs_3_Maneater 1.000000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Pistols_06_Legendary
+GD_Orchid_BossWeapons.Pistol.Pistol_Torgue_5_HeavyX 1.000000
+#GD_IrisEpisode06.M_IrisEp6_LongWayToTheTop
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Pistols_06_Legendary
+GD_Iris_Weapons.Pistols.Pistol_Jakobs_5_Oracle 1.000000
+#GD_Sage_Ep5.M_Sage_Mission05
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Pistols_06_Legendary
+GD_Sage_Weapons.Pistols.Pistol_Jakobs_5_BigIron 1.000000
+#GD_Aster_Plot_Mission04.M_Aster_PlotMission04
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Pistols_06_Legendary
+GD_Aster_Weapons.Pistols.Pistol_Dahl_5_Lockjaw 1.000000
+#GD_Anemone_Plot_Mission060.M_Anemone_PlotMission060
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Pistols_06_Legendary
+GD_Anemone_Weapons.Pistol.Pistol_Jakobs_5_Venus 1.000000
+GD_Anemone_Weapons.Pistol.Pistol_Torgue_5_Irradiator 1.000000
+#GD_FlaxMissions.M_BloodHarvest
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Pistols_06_Legendary
+GD_Flax_Weapons.Pistol.Pistol_Maliwan_5_HellBreath 1.000000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Shotguns_06_Legendary
+GD_Orchid_BossWeapons.Shotgun.SG_Hyperion_5_Interceptor 1.000000
+#GD_IrisEpisode06.M_IrisEp6_LongWayToTheTop
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Shotguns_06_Legendary
+GD_Iris_Weapons.Shotguns.SG_Tediore_5_Tempest 1.000000
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Shotguns_06_Legendary
+GD_Aster_Weapons.Shotguns.SG_Jakobs_5_Eclipse 1.000000
+#GD_Anemone_Plot_Mission060.M_Anemone_PlotMission060
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Shotguns_06_Legendary
+GD_Anemone_Weapons.Shotguns.SG_Torgue_5_Vandal 1.000000
+GD_Anemone_Weapons.Shotguns.SG_Bandit_5_Perforator 1.000000
+#GD_Nast_Vday_Mission_Plot.M_Nast_Vday
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_Shotguns_06_Legendary
+GD_Nasturtium_Weapons.Shotgun.SG_Torgue_5_BoomStickMk 1.00000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_SMG_06_Legendary
+GD_Orchid_BossWeapons.SMG.SMG_Hyperion_5_Synewave 1.000000
+#GD_Sage_Ep5.M_Sage_Mission05
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_SMG_06_Legendary
+GD_Sage_Weapons.SMG.SMG_Dahl_5_Rattlesnake 1.000000
+#GD_Aster_Plot_Mission04.M_Aster_PlotMission04
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_SMG_06_Legendary
+GD_Aster_Weapons.SMGs.SMG_Maliwan_5_Cyclone 1.000000
+GD_Aster_Weapons.SMGs.SMG_Bandit_5_Wehndigo 1.000000
+#GD_Anemone_Plot_Mission060.M_Anemone_PlotMission060
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_SMG_06_Legendary
+GD_Anemone_Weapons.SMG.SMG_Tediore_5_BloodBank 1.000000
+GD_Anemone_Weapons.SMG.SMG_Dahl_5_Torrent 1.000000
+/None
+#GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_SniperRifles_06_Legendary
+GD_Orchid_BossWeapons.SniperRifles.Sniper_Jakobs_5_Penumbra 1.000000
+#GD_IrisEpisode06.M_IrisEp6_LongWayToTheTop
++GD_Itempools.WeaponPools_Dynamic.Pool_Weapons_SniperRifles_06_Legendary
+GD_Iris_Weapons.SniperRifles.Sniper_Dahl_5_Deathraze 1.000000

@@ -1,0 +1,279 @@
+06/12/23
+v.1.2.0 - Balance Update
+
+- Fixed the issue with hotfixes breaking randomly. Additionaly, filters out duplicate official hotfixes when using mods saved by 
+  legacy BLCMM and openBLCMM at the same time;
+- Adjusted drop chances for some of the rare/evolved spawn enemies;
+- Buffed almost all custom mini bosses;
+- Moved Dominion to be an OP exclusive quest reward to Symbiosis quest;
+- Fixed Skewer deleting from the inventory after picking up;
+- Changed Incinerator to E-Tech rarity;
+- Changed Spitfire to have a variable blast radius and blast damage up to 300%;
+- Changed Roaster to now has a Maliwan barrel with its respective stats. Removed explosive element;
+- Changed Pendulum to now has a Vladof barrel with its respective stats. 
+  Increased Damage and Elemental Effect Damage by 50% and 100%. Reduced ammo consumption by 1;
+- Increased Elemental Effect Damage on Logan's Gun by 100%;
+. Increased Magazine Size on Requiem by 50%;
+- Increased Damage on Patience by 20%;
+- Increased Damage on Smart-Gun by 50%;
+- Increased Damage and blast radius on KRASH! by 30% and 100%;
+- Increased Damage on Weasel by 20%;
+- Increased Damage and Fire Rate on Equilibrium by 30% and 10%;
+- Increased Damage and blast radius on Keg O' Powder by 30% and 20%;
+- Increased all the corrosive properties on Toxoid shield by additional 75%;
+- Reduced effect duration on Woodpecker and hopefuly preventing the effect from stacking too high;
+- Reduced pellet count on Headbanger by 2;
+- Reduced Elemental Effect Chance and Elemental Effect Damage on Meltdown by 50% and 150%;
+- Reduced the projectile speed of Twitch grenade mod. 
+  Apparently too much projectile speed makes it act weird. Increased Damage by 40% and slightly increased blast radius;
+- Reduced Damage on Sandstorm by 20% and removed the unintentional Critical Hit Damage bonus;
+- Reduced Damage on Oblivion by 20%;
+- Removed Slag element from Deathwish grenade mod.
+
+
+01/10/23
+v.1.1.9 - Content Update
+
+- Added 16 new items;
+- Added a few returning bosses in vanilla game and TTAoDK DLC.
+
+- Added auto-enable feature. Once you turn it on, it stays on!;
+- Fixed a Statuesque quest glitching out;
+- Fixed a Pimpernel transfer glitch;
+- Fixed some explosive launchers missing an explosive elemental glows;
+- Fixed Crystalisks regening HP after destroying all the leg crystals;
+- Increased Torgue Token rewards for the repeatable battles;
+- Increased the chance of rocket launcher ammo dropping from enemies and other ammo sources;
+- Improved the skins on "starter" Gearbox weapons;
+- Nerfed BadaBoom damage by -200%;
+- Nerfed Torgue-Bandit barrel Damage by 30%, increased ammo consumption by 1;
+- Reduced the ammo consumption for Torgue-Vladof barrel from 3 to 2.
+
+
+18/11/22
+v.1.1.8 - Update
+
+- Added two new stock relic types as well as their legendary versions;
+- Added a bunch few new mini bosses in vanilla and HH3 areas with all new legendary drops;
+- Fixed a lot of Salavador's offhand shenanigans;
+- Money Shot is now changed to correctly look at each hand separately for the Damage bonus and use the proper Magazine Size of 10 for the Max Bonus.
+  With this change the formula has also been adjusted so that the damage loss for each bullet below 10 in the mag is not as much, now you only lose 
+  7% of your damage for each missing bullet rather than 10%;
+- Made a lot of Salvador COMs apply to his offhand as well, including Allegiance Bonuses;
+- Balanced ARs and SMGs to have more distinctive features and stats;
+- Added Bullet Deflection for Deathtrap with Annoyed Android skill;
+- Fixed Turtle Shield HP scaling, negative HP does not scale in OP levels anymore;
+- Fixed Legendary Sniper COM negative HP scaling;
+- Jakobs shield now have improved health regeneration;
+- Removed H3RL-E cutscene;
+- ...
+- Again, probably a few more fixes that I've forgot to note :)
+
+
+13/06/21
+v.1.1.7 - Update
+
+- Added 2 new pearlescent weapons to gen2 pearlescent pool;
+- Added 2 new pearlescent items to gen3 pearlescent pool;
+- Added a new legendary weapon to Ocean; 
+
+- Fixed dynamic loot sources for Apocalypse and Arctic Fox;
+- Fixed some loot pools not dropping their dedicated loot;
+- Fixed some new class mods not properly applying their skills;
+- Fixed Deputy's Badge artifact not increasing Reload Speed;
+- Fixed Retainer shield not reducing players Movement Speed when equipped;
+- Made Torgue barrels on Assault Rifle slightly more rare;
+- Removed slag element from Anomaly pearlescent SMG;
+- Two unique redeemable weapons are now of unique rarity;
+- ...
+- Again, probably a few more fixes that I've forgot to note :)
+
+
+22/04/21
+v.1.1.6 - Major Update
+
+- Completely reworked file / package structure for easier future updates (see NOTE);
+- Fixed parts missing in the main menu for constructed gear;
+- Fixed Favorite/Trash feature in inventory;
+- Fixed quest items auto-equip on s/q;
+- Fixed players ammo being reffiled on s/q;
+- New UVHM balance (should be even easier to play);
+- Nerfed health on all raid bosses by roughly 300%;
+- Increased XP gain from all raid bosses by roughly 300%;
+- Increased XP gain from L72 onward;
+- Added Gen2 ONLY pearlescents to Tubbies;
+- Increased spawn chance for Chubby / Tubby enemies;
+- Legendary COMs (Gen2) from Tubbies now always drop for your class only;
+- Rakk Sparrow now properly spawns;
+- Flamme Tosser shield is now renamed to Firefly and can be obtained from Kickstart My Heart quest at any level;
+- Cluster Fun is now a Bandit launcher;
+- Added 2 new OP exclusive legendaries to Lilith DLC;
+- Added Gen3 (New Exodus pearlescents) to Loot Nests in Lilith DLC;
+- ...
+- Lots of other changes that I've completely forgot to note somewhere... :)
+
+
+28/01/21
+v.1.1.5 - Content and Balance Update Phase 4
+
+- Added 1 new OP exclusive seraph to Seraph vendor in Tiny Tina DLC;
+- Added 3 new OP exclusive legendaries to Tiny Tina DLC;
+
+- Increased shock damage multiplier vs. shields from 1.5 to 2.00;
+- Shock damage over time now stacks;
+- Adjusted markup for vendor prices;
+- Added 3 new unique items that spawn in the world;
+- Added fixed, guaranteed spawn locations for Izago, Spiderling of Caustannog, Duck, Starshriek and Six Ball;
+- Dynamic loot quest rewards now have separate loot pools;
+- Tuned down some of the enemy resistances and shield values in Lilith DLC;
+- Haderax gear set now has a new drop source.
+
+
+08/01/21
+v.1.1.4 - Content Update
+
+- New mini boss in the base game;
+- Added 1 new legendary drop in Lilith DLC;
+- Added 1 new OP exclusive quest reward in Tiny Tina DLC;
+
+- Fixed some enemies in Lilith DLC dropping their (un)intentional loot;
+- Fixed some visual bugs with Axton COMs.
+
+
+26/12/20
+v.1.1.3 - Content and Balance Update Phase 3
+
+- Added 1 new OP exclusive quest reward in Hammerlock DLC;
+- Added 1 new OP exclusive seraph weapon to Seraph vendor in Hammerlock DLC;
+- Added 2 new OP exclusive legendaries to Hammerlock DLC;
+
+- Fixed a bug where your loot in vendors would stay at max quality after swaping modes or early game stage zones;
+- OP levels have been tuned a bit. Starting from OP1, enemy damage reduction will have a fixed increase of 5% per level, maxing out at 50% at OP10.
+
+
+20/10/20
+v.1.1.2 - Content and Balance Update Phase 2
+
+- Added 1 more exclusive redeemable weapon;
+- Added 2 more OP exclusive quest rewards in Torgue DLC;
+- Added 2 new OP exclusive legendaries to Torgue DLC;
+- Fixed the weird glitches (hopefully), missing textures, killed enemy glitches;
+- Doubled the healing rate of all Moxxi weapons.
+
+- For skill balance changes, please refer to additional changelog inside the mod folder.
+
+
+27/09/20
+v.1.1.1 - Content and Balance Update Phase 1
+
+- Added 4 more OP exclusive quest rewards. 3 of them are in the main game, 1 in Scarlett DLC;
+- Added 1 new OP exclusive seraph weapon to Seraph vendor in Scarlett DLC;
+- Added 2 new OP exclusive legendary weapons to Scarlett DLC.
+
+- For gear balance changes, please refer to additional changelog inside the mod folder.
+
+
+12/09/20
+v.1.1.0 - Content Update
+
+- Laying the groundwork for OP exclusive drops;
+- Added 3 new OP exclusive legendaries to the base game that drop from the main bosses;
+- Added 1 OP exclusive quest reward;
+- Added 1 OP exclusive seraph item to Torgue DLC vendor;
+
+- Increased chubby / tubby loot drops to be guaranteed across all playthroughs;
+- Made all vendors spawn better loot based on players level;
+- Reduced the drop chance for The Darkening;
+- Changed some starting items for boosted characters.
+
+
+29/08/20
+v.1.0.9 - Update
+
+- Added a custom command for allegiance runs, open the console, type runallegiance, hit enter;
+- Added manufacturer lootpools to HH2 Tributes.
+
+
+22/08/20
+v.1.0.8 - Content Update
+
+- New mini boss.
+
+- Increased Muscles spawn chance;
+- Added a unique drop to GOD-liath;
+- Added a new drop to Jacques O'Lantern, Vampire is retired for now but it will come back soon.
+
+
+11/08/20
+v.1.0.7 - Content Update
+
+- Added 3 new Moxxi weapons, manufactured by Bandit, Tediore and Dahl; 
+- Now we have all allegiances covered with a Moxxi weapon.
+
+- Fixed Commercial Appeal quest in DLC2 not giving a unique reward like intended;
+- Fixed some inconsistencies;
+- Fixed audio events for new D&D grenades;
+- Fixed pearlescent drops from LLMs being too common;
+- Removed Disciple COM from Hyperius;
+- Removed some Moxxi quest rewards from her tip jar loot pool;
+- Buffed H3RL-E.
+
+
+02/08/20
+v.1.0.6 - Update
+
+- Fixed a bug that would make your items duplicating;
+- Fixed a bug with Tediore shields being able to have negative value for the bullet regeneration stat.
+
+
+30/07/20
+v.1.0.5 - Update
+
+- Fixed a bug that occurred when enabling Exodus but no valid save was selected;
+- Fixed a bug that caused the bank to not save the items correctly;
+- Fixed a black market SDU presentation to show correct numbers for upgrading;
+- Fixed the reload projectile scaling on custom Tediore SMGs;
+- Added one new exclusive weapon.
+
+
+27/07/20
+v.1.0.4 - Update
+
+- Added a notification on first startup after enabling Exodus, to make sure everything is working;
+- Added some new MotDs with very useful tips and trivias;
+- Fixed backpack bug where you were able to pick up items beyond its capacity;
+- Fixed a rare crash that could occur when killing Dukino's Mom.
+
+
+24/07/20
+v.1.0.3 - Content Update
+
+- Jakobs Pepperbox is back, including a legendary version;
+- New mini boss;
+
+- Expanded gear Redeem Module to be able to generate items as well;
+- Fixed UnicodeDecode errors;
+- Fixed a rare crash that could occur when killing Henry;
+- Fixed some unintended drops;
+- Fixed some red text inconsistencies;
+- Reverted back the skill progression changes.
+
+
+18/07/20
+v.1.0.2 - Update
+
+- Further increased stability, added extensive support for troubleshooting the mod;
+- Decreased load times;
+- Added support for external mods;
+- Added gear Reedem Module.
+
+
+17/07/20
+v.1.0.1 - Stability Update
+
+- Fixed some stability bugs related to missing DLCs;
+- Added troubleshooting support for custom save system;
+- Fixed BLNG Loader not respawning in Moxxi HH.
+
+
+

@@ -1,0 +1,54 @@
+/Orchid_OasisTown_P
+#AIPawnBalanceDefinition
++ cond_mission_completed_true=GD_Orchid_Plot.M_Orchid_PlotMission01;
+GD_Orchid_Pop_NoBeard.PawnBalance_Orchid_NoBeard (X=-23484, Y=29322 ,Z=6298) (Pitch=0, Yaw=0, Roll=0) (0, 2)
+/CastleExterior_P
+#InventoryBalanceDefinition
+GD_Aster_ItemGrades.Shields.ItemGrade_Gear_Shield_Booster_03_WillWisp (X=17019,Y=16065,Z=4555) (Pitch=16000,Yaw=0,Roll=0) (-2, 0)
+/Docks_P
+#WeaponBalanceDefinition
++ cond_add_random=random skewer_runnable;
+GD_Aster_Weapons.Snipers.SR_Jakobs_3_Skewer (X=-28189, Y=-11990 ,Z=-10910) ((Pitch=14000,Yaw=8000,Roll=0) (0, 1)
++ cond_add_random=random skewer_runnable;
+GD_Aster_Weapons.Snipers.SR_Jakobs_3_Skewer (X=0, Y=0 ,Z=0) ((Pitch=14000,Yaw=8000,Roll=0) (0, 1)
+/Sandworm_P
+#AIPawnBalanceDefinition
++ cond_mission_completed_true=GD_Anemone_Side_VaughnPart2.M_Anemone_VaughnPart2;
+GD_Anemone_Pop_WildLife.Balance.PawnBalance_SandWorm_Rachella (X=41701, Y=-25762 ,Z=-3541) (Pitch=0, Yaw=16000, Roll=0) (0, 2)
++ cond_mission_completed_true=GD_Anemone_Side_VaughnPart2.M_Anemone_VaughnPart2;
+GD_Anemone_Pop_WildLife.Balance.PawnBalance_InfectedSandWorm (X=42866, Y=-25181 ,Z=-3527) (Pitch=0, Yaw=16000, Roll=0) (0, 2)
++ cond_mission_completed_true=GD_Anemone_Side_VaughnPart2.M_Anemone_VaughnPart2;
+GD_Anemone_Pop_WildLife.Balance.PawnBalance_InfectedSandWorm (X=40967, Y=-24096 ,Z=-3536) (Pitch=0, Yaw=16000, Roll=0) (0, 2)
++ cond_mission_completed_true=GD_Anemone_Side_VaughnPart2.M_Anemone_VaughnPart2;
+GD_Anemone_Pop_WildLife.Balance.PawnBalance_InfectedSandWorm (X=43196, Y=-24193 ,Z=-3528) (Pitch=0, Yaw=16000, Roll=0) (0, 2)
++ cond_mission_completed_true=GD_Anemone_Side_VaughnPart2.M_Anemone_VaughnPart2;
+GD_Anemone_Pop_WildLife.Balance.PawnBalance_InfectedSandWorm (X=41219, Y=-24897 ,Z=-3537) (Pitch=0, Yaw=16000, Roll=0) (0, 2)
+/Grass_Lynchwood_P
+#AIPawnBalanceDefinition
+GD_Population_Midget.Balance.PawnBalance_Duck (X=-9514, Y=-4112 ,Z=248) (Pitch=0, Yaw=16000, Roll=0) (0, 2)
+/HypInterlude_P
+#AIPawnBalanceDefinition
++ cond_mission_completed_true=GD_Episode06.M_Ep6_RescueRoland; cond_add_random=random izago;
+GD_Population_Probe.Balance.PawnBalance_Izago (X=40431, Y=40049 ,Z=2700) (Pitch=0, Yaw=35000, Roll=0) (0, 2)
++ cond_mission_completed_true=GD_Episode06.M_Ep6_RescueRoland; cond_add_random=random izago;
+GD_Population_Probe.Balance.PawnBalance_Izago (X=47350, Y=46640 ,Z=2116) (Pitch=0, Yaw=38000, Roll=0) (0, 2)
+/Grass_P
+#AIPawnBalanceDefinition
++ cond_mission_completed_true=GD_Z2_Overlooked3.M_Overlooked3;
+GD_Population_Loader.Balance.PawnBalance_LoaderSixBall (X=39260, Y=32922 ,Z=4031) (Pitch=16000, Yaw=0, Roll=0) (0, 2)
+/caverns_p
+#AIPawnBalanceDefinition
+GD_Population_SpiderAnt.Balance.PawnBalance_SpiderlingOfCau (X=-9067, Y=-14777 ,Z=-2745) (Pitch=0, Yaw=0, Roll=0) (0, 2)
+/Grass_Cliffs_P
+#AIPawnBalanceDefinition
++ cond_mission_completed_true=GD_Episode14.M_Ep14_SearchingTheWreckage;
+GD_Population_Loader.Balance.PawnBalance_Starshriek (X=9862, Y=2048 ,Z=8389) (Pitch=0, Yaw=30000, Roll=0) (0, 2)
+/caverns_p
+#WeaponBalanceDefinition
+GD_Weap_Launchers.A_Weapons_Unique.RL_Tediore_3_SunlightJavelin (X=19675,Y=34460,Z=75) (Pitch=2000,Yaw=10000,Roll=16000) (-2, 0)
+/PandoraPark_P
+#WeaponBalanceDefinition
++ cond_mission_completed_true=GD_Episode10.M_Ep10_BirdISTheWord; cond_mission_completed_false=GD_Episode11.M_Ep11_LikeATonOf;
+GD_Weap_SniperRifles.A_Weapons_Unique.Sniper_Maliwan_3_Mordecai (X=-22513,Y=61441,Z=1028) (Pitch=50000,Yaw=34000,Roll=0) (-2, 0)
++ cond_mission_completed_true=GD_Episode11.M_Ep11_LikeATonOf;
+GD_Weap_SniperRifles.A_Weapons_Unique.Sniper_Maliwan_3_Mordecai (X=0,Y=0,Z=0) (Pitch=0,Yaw=0,Roll=0) (-2, 0)

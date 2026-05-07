@@ -1,0 +1,45 @@
+{
+    "Weapons": [],
+    "Items": [
+        {
+            "ItemDefinition": "GD_GrenadeMods.A_Item_Custom.GrenadeMod_SkyRocket",
+            "BalanceDefinition": "GD_GrenadeMods.A_Item_Custom.GM_SkyRocket",
+            "ManufacturerDefinition": "GD_Manufacturers.Manufacturers.Bandit",
+            "ManufacturerGradeIndex": 0,
+            "AlphaItemPartDefinition": "None",
+            "BetaItemPartDefinition": "GD_GrenadeMods.Delivery.Delivery_SkyRocket",
+            "GammaItemPartDefinition": "GD_GrenadeMods.Trigger.Trigger_Grade1",
+            "DeltaItemPartDefinition": "GD_GrenadeMods.Accessory.Accessory_Incendiary_Grade1",
+            "EpsilonItemPartDefinition": "GD_GrenadeMods.Damage.Damage_Grade4",
+            "ZetaItemPartDefinition": "GD_GrenadeMods.DamageRadius.DamageRadius_Normal",
+            "EtaItemPartDefinition": "None",
+            "ThetaItemPartDefinition": "GD_GrenadeMods.StatusDamage.StatusDamage_Grade1",
+            "MaterialItemPartDefinition": "GD_GrenadeMods.Material.Material_Bandit_3_Rare",
+            "PrefixItemNamePartDefinition": "None",
+            "TitleItemNamePartDefinition": "GD_GrenadeMods.Title.Title_SkyRocket",
+            "GameStage": 1,
+            "UniqueId": 810114022,
+            "Mark": 1
+        },
+        {
+            "ItemDefinition": "GD_Artifacts.A_Item_Unique.Artifact_VaultHunter",
+            "BalanceDefinition": "GD_Artifacts.A_Item_Unique.A_VaultHunter",
+            "ManufacturerDefinition": "GD_Manufacturers.Artifacts.Artifact_TypeA",
+            "ManufacturerGradeIndex": 1,
+            "AlphaItemPartDefinition": "GD_Artifacts.Enable1st.EnableFirst_Effect1",
+            "BetaItemPartDefinition": "GD_Artifacts.Enable1st.EnableFirst_Effect2",
+            "GammaItemPartDefinition": "None",
+            "DeltaItemPartDefinition": "None",
+            "EpsilonItemPartDefinition": "None",
+            "ZetaItemPartDefinition": "None",
+            "EtaItemPartDefinition": "GD_Artifacts.Body.Body_VaultHunter",
+            "ThetaItemPartDefinition": "GD_Artifacts.Upgrade.Upgrade_Grade8",
+            "MaterialItemPartDefinition": "None",
+            "PrefixItemNamePartDefinition": "None",
+            "TitleItemNamePartDefinition": "None",
+            "GameStage": 1,
+            "UniqueId": 1559173455,
+            "Mark": 1
+        }
+    ]
+}
