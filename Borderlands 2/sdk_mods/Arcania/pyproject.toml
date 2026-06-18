@@ -1,0 +1,12 @@
+[project]
+name = "Arcania"
+version = "0.4.0"
+authors = [{ name = "TheArcanist" }]
+description = "A lightweight overhaul and gear pack, providing 100+ new weapons and gear to help melt your enemies' faces off!"
+
+[tool.sdkmod]
+name = "Arcania"
+license = { name = "MIT", url = "https://choosealicense.com/licenses/mit/" }
+coop_support = "ClientSide"
+download = "https://www.nexusmods.com/borderlands2/mods/397"
+version = "0.4.0"
