@@ -1,0 +1,60 @@
+NOTE: if it is not on here, it has already been set
+
+use area: "make buttstallion" drop pool spawnitems_84 drop a rare at .1, and drop uvhm exclusive at rate of .9. also make drop pool 58 contain pool for gemstone launchers
+	use 83 to drop set of 1-3 special unique weapons/gear that are buttstallion exclusive
+
+	
+	Loot pools to still fill:
+
+tributes from torgue head hunter: all drop mockingjay and insurrection. fleshfemale drops tribute exodus
+	all other tributes get own weapon.
+		flesh male: unnamed pruple smg
+		crater female: ouroborus
+		crater male: slugger
+		incin male: frozen sun
+		incin female: boom burst
+		lynch male: etherium
+		lynch female: reaper
+		raider male: blazing recurve
+		raider female: buffet
+
+Love threshers?: all drop cutthroat and 1 more special. 
+	white no special drop (done)
+	green drops blue: wheel of fortune
+	blue drops purple: majesty
+	purple drops legendary: boring gun
+	legendary drops unrequited (already done)
+		creamy mongolian shared uvhm
+		add pandoras grenade as uniquerare drop from all of them with it gaurenteed by legendary
+
+reference majima everwhere:
+	sarcastic slab
+	beer drops
+
+new arcania sources for more gear:  
+
+
+Chief Shaker
+Gerald Rivers
+Cicero
+Flynn
+Quake
+JKB Loader
+Satan Claws
+Skagmeat
+Slag Eater
+V1-P3R
+Varrie V. Venson
+
+Also do badass buzzards
+look into legendaries for:
+	tropical badass varkids
+	badass savages
+	badass or large craboids
+	bar tanks/spr tanks
+
+
+
+lwt loader: gaurenteed pandoras grenade in chest
+		check azure lands import for implementation
+

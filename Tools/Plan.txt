@@ -1,0 +1,120 @@
+TEST: 
+
+PLAN:
+	add gemstone and etech to azure stuff for new manu and inject them into gemstone loot pools
+
+launcher - gemstone skins add .1 damage, -.1 fire rate, and +1 mag size (gearbox and eridian get .17 of stats) in addition to crit
+	atlas - tediore etech
+	gearbox all etech
+	eridian all etech
+	pangolin - bandit etech
+	dahl - bandit etech
+	hyperion - vladof etech
+	jakobs - maliwan etech
+	torgue etech - maliwan etech
+	gemstone maliwan
+	gemstone tediore
+	gemstone vladof
+	gemstone torgue - maliwan etech
+
+		make sure all new manu barrels match at all rarities: ars get correct torgue, sniper get etech barrels, gemstone get correct mix, etc
+		make anshin etechs unique - custom firing modes with same impact response - adaptive
+			anshin smgs: plasma caster erratic like bandit version with x3, timer event dissapate, and adaptive
+			anshin pistol: omen projectile with adaptive.
+			anshin shotgun: omen as baseline but less projectiles and slightly higher damage. adaptive 
+		make all eridian weapon barrels be etech base rarity same as other etech barrels
+		remove all double accessories from standard weapons
+			eridian, gearbox, and atlas always have double attachments
+	test above
+	verify current chaos custom weapons based on new manu have right part names and references
+		this means fix the troll, gale, etc
+			verfy double attachments and base weapon behaviors where necessary
+		fix all currently existing weapons and gear based on projected changes document	
+	test above
+	review azure custom gear for new imports
+		def look into new manus
+		make blue/purple gearbox/vladof/eridian shotgun
+		make blue/purple/etech eridian launcher
+	record above
+	modify some existing weapon types to be new manu where possible
+		review entire chaos custom catalog
+				legendary, gemstone, gemstone legendary, pearl, effer, void, seraph
+			this is most time consuming
+		GOAL: 10 of each new brand, except gearbox and eridian maybe
+			1 gemstone unique, etech unique, and gemstone legendary of each brand
+	record above
+	remove edits to gemstone weapons from exodus and place into blcm as optional skins
+		i like the og ones more
+	test above
+	make arcania jakobs grenades be pangolin
+		modify skin mesh to be torgue maliwan
+		make sure to modify existing customs too
+	test above
+	modify nanite to increase movement by 7% on parts and have natural double status chance on parts
+		review skill based effects
+		change damage stats
+	review cryo effects
+	modify radiation status damage to be incredibly high
+		review damage stats and skill passive
+	integrate newest azurelands mods for sdk and look for new enemies section
+	add unique tps lasers to enemies
+		maybe as dynamic drops from enemies post game completion?
+	make gold chest only drop gemstone, etech, and above
+		remove all purple and rebalance drop rates everywhere within
+	reintegrate most up tp date azure and replace the saved weapons, make sure the missing manus are updated based on the changes, and enemy changes are updated
+	
+name a pistol claptraps repeater - rare find in claptrap fireplace --> replace kroms revolver drop source
+	reroute krom to glutenous thresher
+
+test all respawning bosses
+	fix guy who drops buzzsaw to respawn only after completion of his mission
+
+look into respawnable bosses
+	make glutenous thresher respawn and drawp a unique
+		Outwash_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_12 or 11
+	claptrap spider, orc, golem, maxibillion, brooms?
+	
+
+glutenous thresher drop?
+claptrap spider, orc, golem, maxibillion?
+
+
+create a legendary plus pearl for buzzaxe
+	add it to GD_Itempools.WeaponPools.Pool_Weapons_All_06_Legendary
+	legendary plus pearl pool identical to launcher variant for drop odds internally
+	remove legendary buzzaxe all from laegendary ar loot pool
+
+based on claude review, verify no repeat loads of packages and such throughout exodus and blcm
+	add both files to claude and have it review which packages to remove
+		save a backup of patch_chaos.blcm before doing this
+
+test and verify all dynamic drops from exodus
+	if they do not work for post mission complete, make the drops rare
+
+continue adding weapons as per prior methods
+
+=========FUTURE PLANS============
+wait for the modernization of exodus to continue with the mod
+	merge modern exodus with current build
+	modify current build gear into own constructor stuff or remake into command extensions
+
+include enemy multiplier and easy refresh mods to TEST
+	maybe they will work well with command extension exodus
+
+wait for the update to snowbound to be integrated
+	merge weapon definitions and changes into current snowbound
+	review current azurelands for some snowbound gear that has been modernized
+
+
+clean up mod pack removing unused data
+
+		Add to a sword or throwing knife?
+	GD_SkeletonShared.Projectiles.Projectile_Skeleton_Sword_Stun
+	GD_SkeletonShared.Projectiles.Projectile_Skeleton_Sword
+	GD_OrcShared.Projectiles.Orc_Sword
+
+
+
+
+random value like gilded does not work on scale values
+figure out reload animation and atlas manufacturer. literally fixing this solves all of the problems.

@@ -1,0 +1,74 @@
+{
+    "Options": {
+        "Include Item Type": true,
+        "Include Part Slots": true,
+        "Font Size": 8,
+        "Remove Descriptions": false,
+        "Weapons": {
+            "Accessory": true,
+            "2nd Accessory": true,
+            "Barrel": true,
+            "Body": true,
+            "Element": true,
+            "Grip": true,
+            "Material": true,
+            "Sight": true,
+            "Stock": true,
+            "Definition": true
+        },
+        "Shields": {
+            "Accessory": true,
+            "Battery": true,
+            "Body": true,
+            "Capacitor": true,
+            "Material": true,
+            "Definition": true,
+            "Extras": true
+        },
+        "Grenades": {
+            "Accessory": true,
+            "Blast Radius": true,
+            "Child Count": true,
+            "Damage": true,
+            "Delivery": true,
+            "Material": true,
+            "Payload": true,
+            "Status Damage": true,
+            "Trigger": true,
+            "Definition": true
+        },
+        "Class Mods": {
+            "Specialization": true,
+            "Primary": true,
+            "Secondary": true,
+            "Penalty": true,
+            "Definition": true,
+            "Extras": true
+        },
+        "Relics": {
+            "Body": true,
+            "Upgrade": true,
+            "Alpha": true,
+            "Beta": true,
+            "Gamma": true,
+            "Delta": true,
+            "Epsilon": true,
+            "Zeta": true,
+            "Definition": true,
+            "Extras": true
+        },
+        "Oz Kits": {
+            "Body": false,
+            "Upgrade": true,
+            "Alpha": false,
+            "Beta": false,
+            "Gamma": false,
+            "Delta": false,
+            "Epsilon": false,
+            "Zeta": false,
+            "Definition": false,
+            "Extras": true
+        }
+    },
+    "AutoEnable": true
+}

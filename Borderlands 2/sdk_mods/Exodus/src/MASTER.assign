@@ -142,13 +142,13 @@ BaseValueAttribute None
 InitializationDefinition None
 BaseValueScaleConstant 1.000000
 ItemPool GD_Itempools.Runnables.Pool_Joey
-BaseValueConstant 0.500000
-BaseValueAttribute None
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques'
 InitializationDefinition None
 BaseValueScaleConstant 1.000000
 ItemPool GD_Itempools.Runnables.Pool_Chaos_TNTina
-BaseValueConstant 0.500000
-BaseValueAttribute None
+BaseValueConstant 0.000000
+BaseValueAttribute AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniqueRares'
 InitializationDefinition None
 BaseValueScaleConstant 1.000000
 +

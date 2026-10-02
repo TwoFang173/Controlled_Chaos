@@ -1,0 +1,7 @@
+{
+    "Options": {
+        "Compress Saves": false,
+        "Reroll Vendors on Level Transitions": true
+    },
+    "AutoEnable": true
+}

@@ -1,0 +1,116 @@
+{
+  "BL2": {
+    "Vanilla/UCP": [
+      {
+        "name": "Legendary",
+        "min_level": 5,
+        "max_level": 5
+      },
+      {
+        "name": "Legendary",
+        "min_level": 7,
+        "max_level": 10
+      },
+      {
+        "name": "Seraph",
+        "min_level": 501,
+        "max_level": 501
+      },
+      {
+        "name": "Pearlescent",
+        "min_level": 500,
+        "max_level": 500
+      },
+      {
+        "name": "Effervescent",
+        "min_level": 506,
+        "max_level": 506
+      }
+    ],
+    "Exodus": [
+      {
+        "name": "Legendary",
+        "min_level": 7,
+        "max_level": 13
+      },
+      {
+        "name": "Seraph",
+        "min_level": 14,
+        "max_level": 16
+      },
+      {
+        "name": "Pearlescent",
+        "min_level": 490,
+        "max_level": 500
+      },
+      {
+        "name": "Effervescent",
+        "min_level": 506,
+        "max_level": 506
+      }
+    ],
+    "Azurelands 2": [
+      {
+        "name": "Signature",
+        "min_level": 5,
+        "max_level": 5
+      },
+      {
+        "name": "Legendary",
+        "min_level": 7,
+        "max_level": 10
+      },
+      {
+        "name": "Hybrids",
+        "min_level": 12,
+        "max_level": 170
+      },
+      {
+        "name": "Seraph",
+        "min_level": 501,
+        "max_level": 501
+      },
+      {
+        "name": "Pearlescent",
+        "min_level": 500,
+        "max_level": 500
+      },
+      {
+        "name": "Effervescent",
+        "min_level": 506,
+        "max_level": 506
+      }
+    ]
+  },
+  "TPS": {
+    "Exodus": [
+      {
+        "name": "Legendary",
+        "min_level": 5,
+        "max_level": 5
+      },
+      {
+        "name": "Legendary",
+        "min_level": 7,
+        "max_level": 10
+      },
+      {
+        "name": "Pearlescent",
+        "min_level": 500,
+        "max_level": 500
+      }
+    ],
+    "Vanilla/UCP": [
+      {
+        "name": "Legendary",
+        "min_level": 5,
+        "max_level": 5
+      },
+      {
+        "name": "Legendary",
+        "min_level": 7,
+        "max_level": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+fix: snowbound golden chest pool weights
+fix: golden chest seraph weapons appear in global drop pool 
+	appeared in digistruct chest in digistruct peak
+
+
+verify: maxibillion health is really high
+verify: Hypernova operates as intended
+
+saving and quitting in southern shelf bay causes a crash?
+save quit with skill points to be spent removes them
