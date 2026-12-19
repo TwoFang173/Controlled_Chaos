@@ -52,7 +52,7 @@ set Sage_RockForest_Combat.TheWorld:PersistentLevel.PopulationOpportunityDen_1 P
 /None
 #GD_Aster_SwordInStone.M_SwordInStoner
 +GD_Aster_ItemPools.Runnables_Dynamic.Pool_Unmotivated
-GD_Weap_Pistol.A_Weapons_Unique.Pistol_Dahl_3_BridgeTroll 1.000000
+GD_Weap_Pistol.A_Weapons.Pistol_Anshin_3_BridgeTroll 1.000000
 /Dark_Forest_P
 #GD_Aster_CriticalFail.M_CriticalFail
 set Dark_Forest_Missions.TheWorld:PersistentLevel.PopulationOpportunityDen_17 IsEnabled True
@@ -227,7 +227,7 @@ GD_Artifacts.A_Item_Unique.A_Deputy 1.000000
 /None
 #GD_Z2_HellHathNo.M_FloodingHyperionCity
 +GD_Itempools.Runnables_Dynamic.Pool_Foreman
-GD_Aster_Weapons.Launchers.RL_Maliwan_5_Helix 1.000000
+GD_Weap_Launchers.A_Weapons.RL_Dahl_3_Helix 1.000000
 /None
 #GD_Z1_IceManCometh.M_IceManCometh
 +GD_Itempools.Runnables_Dynamic.Pool_FreezingPsycho
@@ -245,7 +245,7 @@ GD_Weap_Pistol.A_Weapons_Unique.Pistol_Hyperion_3_Fibber 1.000000
 /None
 #GD_Z1_CordiallyInvited.M_CordiallyInvited03
 +GD_Itempools.Runnables_Dynamic.Pool_MadameVonBartlesby
-GD_Weap_Launchers.A_Weapons_Unique.RL_Vladof_3_Gale 1.000000
+GD_Weap_Launchers.A_Weapons.RL_Atlas_3_Gale 1.000000
 /None
 #GD_Z3_Bane.M_Bane
 +GD_Itempools.Runnables_Dynamic.Pool_McNally
@@ -267,7 +267,7 @@ GD_Aster_GrenadeMods.A_Item.GM_Yaka 1.000000
 /None
 #GD_Z2_FreeWilly.M_FreeWilly
 +GD_Itempools.Runnables_Dynamic.Pool_Pimon
-GD_Aster_Weapons.Snipers.SR_Jakobs_3_HeadPopper 1.000000
+GD_Weap_SniperRifles.A_Weapons.Sniper_Gearbox_3_HeadPopper 1.000000
 /None
 #GD_Z1_ChildrenOfPhoenix.M_TheEnkindling
 +GD_Itempools.Runnables_Dynamic.Pool_PyreThresher
@@ -295,11 +295,11 @@ GD_ItemGrades.Shields.ItemGrade_Gear_Shield_Absorption_Equitas 1.000000
 /None
 #GD_Z2_SplinterGroup.M_SplinterGroup
 +GD_Itempools.Runnables_Dynamic.Pool_TMNT
-GD_Sage_Weapons.Shotgun.SG_Torgue_3_Unfriendly 1.000000
+GD_Weap_Shotgun.A_Weapons.SG_Pangolin_3_UnfriendlyFire 1.000000
 /None
 #GD_Z2_FreeWilly.M_FreeWilly
 +GD_Itempools.Runnables_Dynamic.Pool_Tumba
-GD_Exacum_Weapons.Shotgun.SG_Bandit_3_Distributer 1.000000
+GD_Weap_Shotgun.A_Weapons.SG_Atlas_3_Distributer 1.000000
 /None
 #GD_Orchid_Plot_Mission09.M_Orchid_PlotMission09
 +GD_Itempools.ShieldPools_Dynamic.Pool_Shields_Chimera_06_Legendary

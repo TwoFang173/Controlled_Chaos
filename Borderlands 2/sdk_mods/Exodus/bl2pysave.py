@@ -105,24 +105,43 @@ class PySave:
 
     # noinspection PyPep8Naming
     def Enable(self) -> None:
+        logging.logger.debug("[EXODUS SAVE TRACE] startup cached-save lookup entered")
         try:
             pc: unrealsdk.UObject = bl2tools.get_player_controller()
-            self.set_load_path(pc.GetSaveGameNameFromid(pc.GetCachedSaveGame().SaveGameId))
+            save_id = pc.GetCachedSaveGame().SaveGameId
+            filename = pc.GetSaveGameNameFromid(save_id)
+            self.set_load_path(filename)
+            logging.logger.debug(
+                f"[EXODUS SAVE TRACE] startup cached-save lookup completed: "
+                f"save_id={save_id}; filename={filename}; sidecar={self.LOAD_PATH}"
+            )
         except Exception as e:
+            logging.logger.debug(
+                f"[EXODUS SAVE TRACE] startup cached-save lookup failed: "
+                f"{type(e).__name__}: {e}"
+            )
             logging.logger.info(e)
             logging.logger.info("No CachedSaveGame found!")
 
         def hk_save_game(caller: unrealsdk.UObject,
                          function: unrealsdk.UFunction,
                          params: unrealsdk.FStruct) -> bool:
+            logging.logger.debug(f"[EXODUS SAVE TRACE] SaveGame entered: filename={params.Filename}")
             self.set_load_path(params.Filename)
             self.on_save_game(params)
+            logging.logger.debug(f"[EXODUS SAVE TRACE] SaveGame completed: sidecar={self.LOAD_PATH}")
             return True
 
         def hk_begin_load(caller: unrealsdk.UObject,
                           function: unrealsdk.UFunction,
                           params: unrealsdk.FStruct) -> bool:
+            logging.logger.debug(f"[EXODUS SAVE TRACE] BeginLoadGame entered: filename={params.Filename}")
             self.set_load_path(params.Filename)
+            load_path = self.LOAD_PATH
+            logging.logger.debug(
+                f"[EXODUS SAVE TRACE] BeginLoadGame selected sidecar={load_path}; "
+                f"exists={load_path is not None and os.path.isfile(load_path)}"
+            )
             return True
 
         # It seems that ApplyItemSaveGameData() gets always called before ApplyWeaponSaveGameData().
@@ -130,17 +149,31 @@ class PySave:
         def hk_apply_items(caller: unrealsdk.UObject,
                            function: unrealsdk.UFunction,
                            params: unrealsdk.FStruct) -> bool:
+            stage = "cached save lookup"
+            logging.logger.debug("[EXODUS SAVE TRACE] ApplyItemSaveGameData entered")
             try:  # if an exception raises it's because of NewGame
                 # noinspection PyShadowingNames
                 pc: unrealsdk.UObject = bl2tools.get_player_controller()
-                self.set_load_path(pc.GetSaveGameNameFromid(pc.GetCachedSaveGame().SaveGameId))
+                save_id = pc.GetCachedSaveGame().SaveGameId
+                filename = pc.GetSaveGameNameFromid(save_id)
+                self.set_load_path(filename)
+                stage = "sidecar apply"
+                logging.logger.debug(
+                    f"[EXODUS SAVE TRACE] ApplyItemSaveGameData selected save_id={save_id}; "
+                    f"filename={filename}; sidecar={self.LOAD_PATH}"
+                )
                 self.apply_save_game_data(params.SaveGame)
-            except AttributeError:
-                pass
+                logging.logger.debug("[EXODUS SAVE TRACE] ApplyItemSaveGameData completed")
+            except AttributeError as e:
+                logging.logger.debug(
+                    f"[EXODUS SAVE TRACE] ApplyItemSaveGameData suppressed AttributeError "
+                    f"during {stage}: {e}"
+                )
             return True
 
         def hk_apply_weapons(caller: unrealsdk.UObject, function: unrealsdk.UFunction,
                              params: unrealsdk.FStruct) -> bool:
+            logging.logger.debug("[EXODUS SAVE TRACE] ApplyWeaponSaveGameData entered")
             return True
 
         def hk_bank_store_weapon(caller: unrealsdk.UObject,
@@ -168,13 +201,25 @@ class PySave:
         def hk_load_pawn_data(caller: unrealsdk.UObject,
                               function: unrealsdk.UFunction,
                               params: unrealsdk.FStruct) -> bool:
-            if bl2tools.get_world_info().GetStreamingPersistentMapName().lower() != "menumap":
+            map_name = bl2tools.get_world_info().GetStreamingPersistentMapName().lower()
+            logging.logger.debug(f"[EXODUS SAVE TRACE] LoadPlayerPawnDataAsync entered: map={map_name}")
+            if map_name != "menumap":
+                logging.logger.debug(
+                    f"[EXODUS SAVE TRACE] LoadPlayerPawnDataAsync skipped: map={map_name}"
+                )
                 return True
 
             # noinspection PyShadowingNames
             pc: unrealsdk.UObject = bl2tools.get_player_controller()
-            self.set_load_path(pc.GetSaveGameNameFromid(pc.GetCachedSaveGame().SaveGameId))
+            save_id = pc.GetCachedSaveGame().SaveGameId
+            filename = pc.GetSaveGameNameFromid(save_id)
+            self.set_load_path(filename)
+            logging.logger.debug(
+                f"[EXODUS SAVE TRACE] LoadPlayerPawnDataAsync selected save_id={save_id}; "
+                f"filename={filename}; sidecar={self.LOAD_PATH}"
+            )
             self.apply_save_game_data(params.Payload.SaveGame)
+            logging.logger.debug("[EXODUS SAVE TRACE] LoadPlayerPawnDataAsync completed")
             return True
 
         unrealsdk.RegisterHook("WillowGame.WillowPlayerPawnDataManager.LoadPlayerPawnDataAsync",
@@ -292,38 +337,53 @@ class PySave:
             logging.logger.debug(f"Trying to write to {self.LOAD_PATH}")
             with open(self.LOAD_PATH, "w") as file:
                 self.save_backpack(file, params.SaveGame, bank)
+        else:
+            logging.logger.debug("[EXODUS SAVE TRACE] SaveGame skipped: no player pawn")
 
     def apply_save_game_data(self, save_game: unrealsdk.UObject) -> None:
         weapon_data = []
         item_data = []
 
+        phase = "open sidecar"
+        logging.logger.debug(f"[EXODUS SAVE TRACE] sidecar apply started: path={self.LOAD_PATH}")
         with open(self.LOAD_PATH, "r") as file:
             logging.logger.debug(f"Successfully opened file {self.LOAD_PATH}")
             try:
+                phase = "parse sidecar JSON"
                 json_save_file = json.load(file)
 
+                phase = "decode equipped weapons"
                 for slot, weapons in enumerate(json_save_file["Wpn_Equipped"]):
                     my_weap_def, mark = load_weapon_data(weapons)
                     weapon_data.append((my_weap_def, 1 + slot, mark))
 
+                phase = "decode backpack weapons"
                 for weapons in json_save_file["Weapons"]:
                     my_weap_def, mark = load_weapon_data(weapons)
                     weapon_data.append((my_weap_def, 0, mark))
 
+                phase = "decode equipped items"
                 for items in json_save_file["Itm_Equipped"]:
                     my_item_def, mark = load_item_data(items)
                     item_data.append((my_item_def, 1, True, mark))
 
+                phase = "decode backpack items"
                 for items in json_save_file["Items"]:
                     my_item_def, mark = load_item_data(items)
                     item_data.append((my_item_def, 1, False, mark))
 
+                phase = "apply reconstructed inventory"
                 save_game.WeaponData = weapon_data
                 save_game.ItemData = item_data
-                logging.logger.debug(f"Successfully loaded the .json!")
+                logging.logger.debug(
+                    f"[EXODUS SAVE TRACE] sidecar apply completed: "
+                    f"weapons={len(weapon_data)} items={len(item_data)}"
+                )
             except Exception as e:
-                logging.logger.debug(e)
-                logging.logger.debug(f"{file} is empty or not a .json!")
+                logging.logger.debug(
+                    f"[EXODUS SAVE TRACE] sidecar apply failed during {phase}: "
+                    f"{type(e).__name__}: {e}"
+                )
 
     def bank_on_open(self, caller: unrealsdk.UObject) -> bool:
         if caller.MaxSlots == 4:

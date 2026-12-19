@@ -9,9 +9,10 @@ from . import hookmanager
 @logging.log_all_calls(logging.call_logger)
 class Backpack:
     def __init__(self):
-        self.back_base: int = 25
-        self.bank_base: int = 50
-        self.multiplier: int = 5
+        self.back_base: int = 30
+        self.bank_base: int = 75
+        self.back_multiplier: int = 30
+        self.bank_multiplier: int = 75
 
     def Enable(self) -> None:
         hookmanager.instance.register_end_load(self.on_end_load, 3)
@@ -50,8 +51,8 @@ class Backpack:
 
         back = pc.GetBlackMarketUpgrade(7)  # backpack
 
-        inv_manager.InventorySlotMax_Misc = self.back_base + back * self.multiplier
+        inv_manager.InventorySlotMax_Misc = self.back_base + back * self.back_multiplier
 
         if inv_manager.TheBank:
             bank = pc.GetBlackMarketUpgrade(8)  # bank
-            inv_manager.TheBank.ChestSlots = self.bank_base + bank * self.multiplier
+            inv_manager.TheBank.ChestSlots = self.bank_base + bank * self.bank_multiplier

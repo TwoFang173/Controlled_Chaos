@@ -54,9 +54,15 @@ class Exodus(SDKMod):
             self.config.get("main", "log_level").strip(),
             self.config.getboolean("main", "log_all_calls", fallback=False),
         )
+        logging.logger.debug(
+            f"[EXODUS STARTUP] constructing runtime components (log_level={logging.logger.level})"
+        )
 
         self.Constructor = constructor.Constructor(self.FILE_PATH)
-        self.HotfixMan = hotfix_manager.Hotfixer(self.FILE_PATH)
+        self.HotfixMan = hotfix_manager.Hotfixer(
+            self.FILE_PATH,
+            self.config.get("main", "hotfix_set_partition", fallback="all").strip().casefold(),
+        )
         self.Pawns = pawns.Pawns(self.FILE_PATH)
         self.Saves = pysave.PySave(self.FILE_PATH)
         self.Assignor = assignor.Assignor(self.FILE_PATH)
@@ -66,12 +72,15 @@ class Exodus(SDKMod):
         self.Spawner = spawner.Spawner(self.FILE_PATH)
         self.Redeemable = redeemable.Redeemable(self.FILE_PATH)
         self.initial_spawn = True
+        logging.logger.debug("[EXODUS STARTUP] runtime components constructed")
 
     def ModOptionChanged(self, option: OptionManager.Options.Base, new_value: Any) -> None:  # noqa: ANN401, N802
         option.Callback(new_value)  # type: ignore
 
     def Enable(self) -> None:  # noqa: N802
+        logging.logger.debug("[EXODUS STARTUP] Enable entered")
         super().Enable()
+        logging.logger.debug("[EXODUS STARTUP] SDK base Enable completed")
         if not self.ini_works:
             pc = bl2tools.get_player_controller()
             pc.GFxUIManager.ShowTrainingDialog(
@@ -84,19 +93,44 @@ class Exodus(SDKMod):
             raise Exception("Won't enable Exodus with bForceNoMovies .ini Tweak!")
 
         if Game.GetCurrent() == Game.AoDK:
+            logging.logger.debug("[EXODUS STARTUP] enabling AoDK capstone hooks")
             capstones.enable_hooks()
 
-        self.Constructor.Enable()
-        self.HotfixMan.Enable()
-        self.Pawns.Enable()
-        self.Pools.Enable()
-        self.Materials.Enable()
-        self.Saves.Enable()
-        self.Assignor.Enable()
-        self.Backpack.Enable()
-        self.Spawner.Enable()
-        hookmanager.instance.Enable()
-        self.Redeemable.Enable()
+        bypass_components = {
+            name.strip().casefold()
+            for name in self.config.get("main", "bypass_components", fallback="").split(",")
+            if name.strip()
+        }
+        if bypass_components:
+            logging.logger.debug(
+                f"[EXODUS STARTUP] component bypass active: {', '.join(sorted(bypass_components))}"
+            )
+
+        for name, component in (
+            ("constructor", self.Constructor),
+            ("hotfix manager", self.HotfixMan),
+            ("custom pawns", self.Pawns),
+            ("dynamic pools", self.Pools),
+            ("materials", self.Materials),
+            ("saves", self.Saves),
+            ("assignor", self.Assignor),
+            ("backpack", self.Backpack),
+            ("spawner", self.Spawner),
+            ("hook manager", hookmanager.instance),
+            ("redeemable", self.Redeemable),
+        ):
+            if name.casefold() in bypass_components:
+                logging.logger.debug(f"[EXODUS STARTUP] component bypassed by settings.ini: {name}")
+                continue
+            if name == "saves" and self.config.getboolean("main", "bypass_save_hooks", fallback=False):
+                logging.logger.debug(
+                    "[EXODUS SAVE TRACE] saves component bypassed by settings.ini "
+                    "(bypass_save_hooks=true)"
+                )
+                continue
+            logging.logger.debug(f"[EXODUS STARTUP] enabling {name}")
+            component.Enable()
+            logging.logger.debug(f"[EXODUS STARTUP] enabled {name}")
         logging.logger.info("Everything setup and ready to play :)")
         if not self.config.getboolean("main", "has_seen_version_notes"):
             self.config.set("main", "has_seen_version_notes", "true")
@@ -104,6 +138,7 @@ class Exodus(SDKMod):
                 self.config.write(f)
             self.show_version_notes()
 
+        logging.logger.debug("[EXODUS STARTUP] loading mod settings")
         LoadModSettings(self)
 
         def update_nested(nested_option: OptionManager.Options.Base) -> None:
@@ -113,8 +148,10 @@ class Exodus(SDKMod):
                 for child in nested_option.Children:
                     update_nested(child)
 
+        logging.logger.debug("[EXODUS STARTUP] applying mod option callbacks")
         for option in self.Options:
             update_nested(option)
+        logging.logger.debug("[EXODUS STARTUP] mod option callbacks applied")
 
         def init_spawn(_caller: unrealsdk.UObject, _function: unrealsdk.UFunction, _params: unrealsdk.FStruct) -> bool:
             if self.initial_spawn:
@@ -134,7 +171,9 @@ class Exodus(SDKMod):
                         )
             return True
 
+        logging.logger.debug("[EXODUS STARTUP] registering initial-spawn hook")
         unrealsdk.RegisterHook("WillowGame.WillowHUD.CreateWeaponScopeMovie", "ExodusRunningMsg", init_spawn)
+        logging.logger.debug("[EXODUS STARTUP] Enable completed")
 
     def Disable(self) -> None:  # noqa: N802
         pc = bl2tools.get_player_controller()

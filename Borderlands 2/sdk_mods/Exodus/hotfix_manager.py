@@ -10,8 +10,20 @@ from . import bl2tools, logging, matinstconsts
 
 @logging.log_all_calls(logging.call_logger)
 class Hotfixer:
-    def __init__(self, path: os.PathLike) -> None:
+    def __init__(self, path: os.PathLike, set_partition: str = "all") -> None:
         self.PATH = path
+        self.set_partition = set_partition.strip().casefold()
+        self.skip_lines = set()
+        self.load_skip_lines()
+        if self.set_partition not in {"all", "first", "second"}:
+            try:
+                start, end = (int(value) for value in self.set_partition.split(":"))
+            except ValueError as exc:
+                raise ValueError(
+                    "hotfix_set_partition must be 'all', 'first', 'second', or a zero-based range"
+                ) from exc
+            if start < 0 or end < start:
+                raise ValueError("hotfix_set_partition range must be non-negative and ordered")
         self.definition_files = []
         self.keys: List[str] = []
         self.values: List[str] = []
@@ -34,6 +46,16 @@ class Hotfixer:
                 if file.lower().endswith(".definition") or file.lower().endswith(".blcm"):
                     logging.logger.info(f"Loading: {file}")
                     self.definition_files.append(file)
+
+    def load_skip_lines(self) -> None:
+        settings_path = os.path.join(self.PATH, "settings.ini")
+        config = __import__("configparser").ConfigParser(comment_prefixes="/", allow_no_value=True)
+        config.read(settings_path)
+        raw = config.get("main", "hotfix_skip_lines", fallback="")
+        for item in raw.split(","):
+            item = item.strip()
+            if item:
+                self.skip_lines.add(int(item))
 
     def execute(self) -> None:
         """Execute our merged file"""
@@ -69,13 +91,20 @@ class Hotfixer:
     def merge_files(self) -> None:
         spark_service_configuration: str = ""
         set_cmd = "set {} {} ({})\n"
+        normal_set_commands: List[str] = []
         with open(os.path.join(self.PATH, "merge.txt"), "w", encoding="cp1252") as merge_fp:
             for file in self.definition_files:
                 with open(file, encoding="cp1252") as fp:
-                    for line in fp:
+                    for line_number, line in enumerate(fp, start=1):
+                        if line_number in self.skip_lines:
+                            logging.logger.debug(
+                                f"[EXODUS HOTFIX TRACE] skipped source line {line_number}: "
+                                f"{line[:120].rstrip()}"
+                            )
+                            continue
                         if line.lstrip().lower().startswith("set"):
                             if "SparkService" not in line:  # write normal set commands directly to merge.txt
-                                merge_fp.write(line)
+                                normal_set_commands.append(line)
                             else:
                                 # Hotfixes require manual merging later on
                                 _split = line.split(maxsplit=3)
@@ -85,6 +114,29 @@ class Hotfixer:
                                     self.keys.append(to_merge[1:-1])
                                 elif attr.lower() == "values":
                                     self.values.append(to_merge[1:-1])
+
+            partition_description = self.set_partition
+            if self.set_partition == "all":
+                selected_commands = normal_set_commands
+            else:
+                split_at = (len(normal_set_commands) + 1) // 2
+                if self.set_partition == "first":
+                    selected_commands = normal_set_commands[:split_at]
+                elif self.set_partition == "second":
+                    selected_commands = normal_set_commands[split_at:]
+                else:
+                    start, end = (int(value) for value in self.set_partition.split(":"))
+                    if end > len(normal_set_commands):
+                        raise ValueError(
+                            f"hotfix_set_partition end {end} exceeds "
+                            f"{len(normal_set_commands)} ordinary set commands"
+                        )
+                    selected_commands = normal_set_commands[start:end]
+            logging.logger.debug(
+                f"[EXODUS HOTFIX TRACE] set-command partition={partition_description}; "
+                f"applying {len(selected_commands)} of {len(normal_set_commands)} ordinary set commands"
+            )
+            merge_fp.writelines(selected_commands)
 
             # Find the appropriate HotFix method, either:
             # Online -> Use the existing SparkServiceConfiguration
